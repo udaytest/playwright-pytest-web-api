@@ -1,0 +1,759 @@
+Run ID: 20261219-152658-253416
+Working directory: C:\Users\utkar\Desktop\Uday Waghamare\Generative AI\Python
+Command: 'C:\Users\utkar\Desktop\Uday Waghamare\Generative AI\Python\.venv\Scripts\python.exe' -m pytest
+HTML report: c:\Users\utkar\Desktop\Uday Waghamare\Generative AI\Python\test-runs\20261219-152658-253416\test-report.html
+[2026-12-19 15:26:58.340269 India Standard Time] Pytest session started.
+[2026-12-19 15:26:58.397256 India Standard Time] Collection finished: 188 test cases selected.
+[2026-12-19 15:26:58.398659 India Standard Time] START tests/test_api_scenarios.py::test_openapi_contract_is_available
+[2026-12-19 15:26:59.109038 India Standard Time] tests/test_api_scenarios.py::test_openapi_contract_is_available [setup] PASSED (0.710s)
+[2026-12-19 15:26:59.287838 India Standard Time] tests/test_api_scenarios.py::test_openapi_contract_is_available [call] PASSED (0.178s)
+[2026-12-19 15:26:59.289683 India Standard Time] tests/test_api_scenarios.py::test_openapi_contract_is_available [teardown] PASSED (0.001s)
+[2026-12-19 15:26:59.291134 India Standard Time] START tests/test_api_scenarios.py::test_health_status
+[2026-12-19 15:26:59.292200 India Standard Time] tests/test_api_scenarios.py::test_health_status [setup] PASSED (0.001s)
+[2026-12-19 15:26:59.325450 India Standard Time] tests/test_api_scenarios.py::test_health_status [call] PASSED (0.033s)
+[2026-12-19 15:26:59.327053 India Standard Time] tests/test_api_scenarios.py::test_health_status [teardown] PASSED (0.001s)
+[2026-12-19 15:26:59.328423 India Standard Time] START tests/test_api_scenarios.py::test_platform_stats
+[2026-12-19 15:26:59.329883 India Standard Time] tests/test_api_scenarios.py::test_platform_stats [setup] PASSED (0.001s)
+[2026-12-19 15:26:59.362416 India Standard Time] tests/test_api_scenarios.py::test_platform_stats [call] PASSED (0.032s)
+[2026-12-19 15:26:59.363842 India Standard Time] tests/test_api_scenarios.py::test_platform_stats [teardown] PASSED (0.000s)
+[2026-12-19 15:26:59.365074 India Standard Time] START tests/test_api_scenarios.py::test_list_records[users-LIST]
+[2026-12-19 15:26:59.366470 India Standard Time] tests/test_api_scenarios.py::test_list_records[users-LIST] [setup] PASSED (0.001s)
+[2026-12-19 15:26:59.401687 India Standard Time] tests/test_api_scenarios.py::test_list_records[users-LIST] [call] PASSED (0.034s)
+[2026-12-19 15:26:59.404464 India Standard Time] tests/test_api_scenarios.py::test_list_records[users-LIST] [teardown] PASSED (0.001s)
+[2026-12-19 15:26:59.405591 India Standard Time] START tests/test_api_scenarios.py::test_list_records[products-LIST]
+[2026-12-19 15:26:59.406731 India Standard Time] tests/test_api_scenarios.py::test_list_records[products-LIST] [setup] PASSED (0.001s)
+[2026-12-19 15:26:59.442509 India Standard Time] tests/test_api_scenarios.py::test_list_records[products-LIST] [call] PASSED (0.035s)
+[2026-12-19 15:26:59.444751 India Standard Time] tests/test_api_scenarios.py::test_list_records[products-LIST] [teardown] PASSED (0.001s)
+[2026-12-19 15:26:59.446220 India Standard Time] START tests/test_api_scenarios.py::test_list_records[orders-LIST]
+[2026-12-19 15:26:59.447766 India Standard Time] tests/test_api_scenarios.py::test_list_records[orders-LIST] [setup] PASSED (0.002s)
+[2026-12-19 15:26:59.482102 India Standard Time] tests/test_api_scenarios.py::test_list_records[orders-LIST] [call] PASSED (0.033s)
+[2026-12-19 15:26:59.484132 India Standard Time] tests/test_api_scenarios.py::test_list_records[orders-LIST] [teardown] PASSED (0.001s)
+[2026-12-19 15:26:59.486356 India Standard Time] START tests/test_api_scenarios.py::test_list_records[customers-LIST]
+[2026-12-19 15:26:59.488874 India Standard Time] tests/test_api_scenarios.py::test_list_records[customers-LIST] [setup] PASSED (0.003s)
+[2026-12-19 15:26:59.534025 India Standard Time] tests/test_api_scenarios.py::test_list_records[customers-LIST] [call] PASSED (0.044s)
+[2026-12-19 15:26:59.538981 India Standard Time] tests/test_api_scenarios.py::test_list_records[customers-LIST] [teardown] PASSED (0.001s)
+[2026-12-19 15:26:59.541138 India Standard Time] START tests/test_api_scenarios.py::test_list_records[employees-LIST]
+[2026-12-19 15:26:59.543668 India Standard Time] tests/test_api_scenarios.py::test_list_records[employees-LIST] [setup] PASSED (0.003s)
+[2026-12-19 15:26:59.608314 India Standard Time] tests/test_api_scenarios.py::test_list_records[employees-LIST] [call] PASSED (0.063s)
+[2026-12-19 15:26:59.611629 India Standard Time] tests/test_api_scenarios.py::test_list_records[employees-LIST] [teardown] PASSED (0.001s)
+[2026-12-19 15:26:59.613656 India Standard Time] START tests/test_api_scenarios.py::test_list_records[payments-LIST]
+[2026-12-19 15:26:59.615924 India Standard Time] tests/test_api_scenarios.py::test_list_records[payments-LIST] [setup] PASSED (0.002s)
+[2026-12-19 15:26:59.675360 India Standard Time] tests/test_api_scenarios.py::test_list_records[payments-LIST] [call] PASSED (0.058s)
+[2026-12-19 15:26:59.678398 India Standard Time] tests/test_api_scenarios.py::test_list_records[payments-LIST] [teardown] PASSED (0.001s)
+[2026-12-19 15:26:59.681033 India Standard Time] START tests/test_api_scenarios.py::test_list_records[accounts-LIST]
+[2026-12-19 15:26:59.684490 India Standard Time] tests/test_api_scenarios.py::test_list_records[accounts-LIST] [setup] PASSED (0.003s)
+[2026-12-19 15:26:59.734702 India Standard Time] tests/test_api_scenarios.py::test_list_records[accounts-LIST] [call] PASSED (0.047s)
+[2026-12-19 15:26:59.738762 India Standard Time] tests/test_api_scenarios.py::test_list_records[accounts-LIST] [teardown] PASSED (0.001s)
+[2026-12-19 15:26:59.740941 India Standard Time] START tests/test_api_scenarios.py::test_list_records[patients-LIST]
+[2026-12-19 15:26:59.743242 India Standard Time] tests/test_api_scenarios.py::test_list_records[patients-LIST] [setup] PASSED (0.002s)
+[2026-12-19 15:26:59.796902 India Standard Time] tests/test_api_scenarios.py::test_list_records[patients-LIST] [call] PASSED (0.052s)
+[2026-12-19 15:26:59.799752 India Standard Time] tests/test_api_scenarios.py::test_list_records[patients-LIST] [teardown] PASSED (0.001s)
+[2026-12-19 15:26:59.802171 India Standard Time] START tests/test_api_scenarios.py::test_list_records[flights-LIST]
+[2026-12-19 15:26:59.805603 India Standard Time] tests/test_api_scenarios.py::test_list_records[flights-LIST] [setup] PASSED (0.003s)
+[2026-12-19 15:26:59.867997 India Standard Time] tests/test_api_scenarios.py::test_list_records[flights-LIST] [call] PASSED (0.061s)
+[2026-12-19 15:26:59.872679 India Standard Time] tests/test_api_scenarios.py::test_list_records[flights-LIST] [teardown] PASSED (0.001s)
+[2026-12-19 15:26:59.875501 India Standard Time] START tests/test_api_scenarios.py::test_list_records[books-LIST]
+[2026-12-19 15:26:59.878005 India Standard Time] tests/test_api_scenarios.py::test_list_records[books-LIST] [setup] PASSED (0.002s)
+[2026-12-19 15:26:59.923137 India Standard Time] tests/test_api_scenarios.py::test_list_records[books-LIST] [call] PASSED (0.044s)
+[2026-12-19 15:26:59.926268 India Standard Time] tests/test_api_scenarios.py::test_list_records[books-LIST] [teardown] PASSED (0.001s)
+[2026-12-19 15:26:59.928889 India Standard Time] START tests/test_api_scenarios.py::test_list_records[inventory-LIST]
+[2026-12-19 15:26:59.932311 India Standard Time] tests/test_api_scenarios.py::test_list_records[inventory-LIST] [setup] PASSED (0.003s)
+[2026-12-19 15:26:59.978594 India Standard Time] tests/test_api_scenarios.py::test_list_records[inventory-LIST] [call] PASSED (0.045s)
+[2026-12-19 15:26:59.982234 India Standard Time] tests/test_api_scenarios.py::test_list_records[inventory-LIST] [teardown] PASSED (0.001s)
+[2026-12-19 15:26:59.985770 India Standard Time] START tests/test_api_scenarios.py::test_list_records[notifications-LIST]
+[2026-12-19 15:26:59.989071 India Standard Time] tests/test_api_scenarios.py::test_list_records[notifications-LIST] [setup] PASSED (0.003s)
+[2026-12-19 15:27:00.044126 India Standard Time] tests/test_api_scenarios.py::test_list_records[notifications-LIST] [call] PASSED (0.053s)
+[2026-12-19 15:27:00.048717 India Standard Time] tests/test_api_scenarios.py::test_list_records[notifications-LIST] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:00.052500 India Standard Time] START tests/test_api_scenarios.py::test_list_records[carts-LIST]
+[2026-12-19 15:27:00.056662 India Standard Time] tests/test_api_scenarios.py::test_list_records[carts-LIST] [setup] PASSED (0.004s)
+[2026-12-19 15:27:00.114648 India Standard Time] tests/test_api_scenarios.py::test_list_records[carts-LIST] [call] PASSED (0.055s)
+[2026-12-19 15:27:00.121358 India Standard Time] tests/test_api_scenarios.py::test_list_records[carts-LIST] [teardown] PASSED (0.002s)
+[2026-12-19 15:27:00.124339 India Standard Time] START tests/test_api_scenarios.py::test_list_records[reports-LIST]
+[2026-12-19 15:27:00.128051 India Standard Time] tests/test_api_scenarios.py::test_list_records[reports-LIST] [setup] PASSED (0.004s)
+[2026-12-19 15:27:00.172086 India Standard Time] tests/test_api_scenarios.py::test_list_records[reports-LIST] [call] PASSED (0.041s)
+[2026-12-19 15:27:00.174065 India Standard Time] tests/test_api_scenarios.py::test_list_records[reports-LIST] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:00.175793 India Standard Time] START tests/test_api_scenarios.py::test_list_records[webhooks-LIST]
+[2026-12-19 15:27:00.178779 India Standard Time] tests/test_api_scenarios.py::test_list_records[webhooks-LIST] [setup] PASSED (0.003s)
+[2026-12-19 15:27:00.237517 India Standard Time] tests/test_api_scenarios.py::test_list_records[webhooks-LIST] [call] PASSED (0.057s)
+[2026-12-19 15:27:00.240220 India Standard Time] tests/test_api_scenarios.py::test_list_records[webhooks-LIST] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:00.242144 India Standard Time] START tests/test_api_scenarios.py::test_search_sort_and_pagination[users-SEARCH]
+[2026-12-19 15:27:00.245021 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[users-SEARCH] [setup] PASSED (0.003s)
+[2026-12-19 15:27:00.278720 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[users-SEARCH] [call] PASSED (0.032s)
+[2026-12-19 15:27:00.280336 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[users-SEARCH] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:00.281598 India Standard Time] START tests/test_api_scenarios.py::test_search_sort_and_pagination[products-SEARCH]
+[2026-12-19 15:27:00.282904 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[products-SEARCH] [setup] PASSED (0.001s)
+[2026-12-19 15:27:00.322210 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[products-SEARCH] [call] PASSED (0.039s)
+[2026-12-19 15:27:00.326585 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[products-SEARCH] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:00.328825 India Standard Time] START tests/test_api_scenarios.py::test_search_sort_and_pagination[orders-SEARCH]
+[2026-12-19 15:27:00.330907 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[orders-SEARCH] [setup] PASSED (0.002s)
+[2026-12-19 15:27:00.368373 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[orders-SEARCH] [call] PASSED (0.036s)
+[2026-12-19 15:27:00.371624 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[orders-SEARCH] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:00.374154 India Standard Time] START tests/test_api_scenarios.py::test_search_sort_and_pagination[customers-SEARCH]
+[2026-12-19 15:27:00.376963 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[customers-SEARCH] [setup] PASSED (0.003s)
+[2026-12-19 15:27:00.417593 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[customers-SEARCH] [call] PASSED (0.039s)
+[2026-12-19 15:27:00.420724 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[customers-SEARCH] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:00.422588 India Standard Time] START tests/test_api_scenarios.py::test_search_sort_and_pagination[employees-SEARCH]
+[2026-12-19 15:27:00.425185 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[employees-SEARCH] [setup] PASSED (0.003s)
+[2026-12-19 15:27:00.464994 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[employees-SEARCH] [call] PASSED (0.038s)
+[2026-12-19 15:27:00.467323 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[employees-SEARCH] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:00.469634 India Standard Time] START tests/test_api_scenarios.py::test_search_sort_and_pagination[payments-SEARCH]
+[2026-12-19 15:27:00.471858 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[payments-SEARCH] [setup] PASSED (0.002s)
+[2026-12-19 15:27:00.506825 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[payments-SEARCH] [call] PASSED (0.034s)
+[2026-12-19 15:27:00.509450 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[payments-SEARCH] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:00.511274 India Standard Time] START tests/test_api_scenarios.py::test_search_sort_and_pagination[accounts-SEARCH]
+[2026-12-19 15:27:00.514859 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[accounts-SEARCH] [setup] PASSED (0.003s)
+[2026-12-19 15:27:00.554634 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[accounts-SEARCH] [call] PASSED (0.038s)
+[2026-12-19 15:27:00.557049 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[accounts-SEARCH] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:00.558945 India Standard Time] START tests/test_api_scenarios.py::test_search_sort_and_pagination[patients-SEARCH]
+[2026-12-19 15:27:00.561464 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[patients-SEARCH] [setup] PASSED (0.002s)
+[2026-12-19 15:27:00.601347 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[patients-SEARCH] [call] PASSED (0.038s)
+[2026-12-19 15:27:00.604983 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[patients-SEARCH] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:00.606083 India Standard Time] START tests/test_api_scenarios.py::test_search_sort_and_pagination[flights-SEARCH]
+[2026-12-19 15:27:00.607067 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[flights-SEARCH] [setup] PASSED (0.001s)
+[2026-12-19 15:27:00.640043 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[flights-SEARCH] [call] PASSED (0.032s)
+[2026-12-19 15:27:00.641876 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[flights-SEARCH] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:00.643026 India Standard Time] START tests/test_api_scenarios.py::test_search_sort_and_pagination[books-SEARCH]
+[2026-12-19 15:27:00.644229 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[books-SEARCH] [setup] PASSED (0.001s)
+[2026-12-19 15:27:00.678102 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[books-SEARCH] [call] PASSED (0.033s)
+[2026-12-19 15:27:00.681073 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[books-SEARCH] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:00.682844 India Standard Time] START tests/test_api_scenarios.py::test_search_sort_and_pagination[inventory-SEARCH]
+[2026-12-19 15:27:00.685212 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[inventory-SEARCH] [setup] PASSED (0.002s)
+[2026-12-19 15:27:00.725416 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[inventory-SEARCH] [call] PASSED (0.039s)
+[2026-12-19 15:27:00.727832 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[inventory-SEARCH] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:00.730455 India Standard Time] START tests/test_api_scenarios.py::test_search_sort_and_pagination[notifications-SEARCH]
+[2026-12-19 15:27:00.733481 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[notifications-SEARCH] [setup] PASSED (0.003s)
+[2026-12-19 15:27:00.771823 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[notifications-SEARCH] [call] PASSED (0.036s)
+[2026-12-19 15:27:00.775725 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[notifications-SEARCH] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:00.777917 India Standard Time] START tests/test_api_scenarios.py::test_search_sort_and_pagination[carts-SEARCH]
+[2026-12-19 15:27:00.779627 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[carts-SEARCH] [setup] PASSED (0.002s)
+[2026-12-19 15:27:00.821966 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[carts-SEARCH] [call] PASSED (0.041s)
+[2026-12-19 15:27:00.824557 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[carts-SEARCH] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:00.827781 India Standard Time] START tests/test_api_scenarios.py::test_search_sort_and_pagination[reports-SEARCH]
+[2026-12-19 15:27:00.830001 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[reports-SEARCH] [setup] PASSED (0.002s)
+[2026-12-19 15:27:00.875749 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[reports-SEARCH] [call] PASSED (0.044s)
+[2026-12-19 15:27:00.882098 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[reports-SEARCH] [teardown] PASSED (0.002s)
+[2026-12-19 15:27:00.885541 India Standard Time] START tests/test_api_scenarios.py::test_search_sort_and_pagination[webhooks-SEARCH]
+[2026-12-19 15:27:00.889108 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[webhooks-SEARCH] [setup] PASSED (0.004s)
+[2026-12-19 15:27:00.930072 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[webhooks-SEARCH] [call] PASSED (0.039s)
+[2026-12-19 15:27:00.933219 India Standard Time] tests/test_api_scenarios.py::test_search_sort_and_pagination[webhooks-SEARCH] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:00.935845 India Standard Time] START tests/test_api_scenarios.py::test_get_record_by_id[users-GET]
+[2026-12-19 15:27:00.938520 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[users-GET] [setup] PASSED (0.003s)
+[2026-12-19 15:27:00.974247 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[users-GET] [call] PASSED (0.034s)
+[2026-12-19 15:27:00.977269 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[users-GET] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:00.979648 India Standard Time] START tests/test_api_scenarios.py::test_get_record_by_id[products-GET]
+[2026-12-19 15:27:00.982299 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[products-GET] [setup] PASSED (0.003s)
+[2026-12-19 15:27:01.023361 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[products-GET] [call] PASSED (0.039s)
+[2026-12-19 15:27:01.026543 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[products-GET] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:01.028957 India Standard Time] START tests/test_api_scenarios.py::test_get_record_by_id[orders-GET]
+[2026-12-19 15:27:01.031389 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[orders-GET] [setup] PASSED (0.002s)
+[2026-12-19 15:27:01.073217 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[orders-GET] [call] PASSED (0.040s)
+[2026-12-19 15:27:01.076266 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[orders-GET] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:01.078481 India Standard Time] START tests/test_api_scenarios.py::test_get_record_by_id[customers-GET]
+[2026-12-19 15:27:01.081214 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[customers-GET] [setup] PASSED (0.003s)
+[2026-12-19 15:27:01.118414 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[customers-GET] [call] PASSED (0.036s)
+[2026-12-19 15:27:01.121684 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[customers-GET] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:01.124137 India Standard Time] START tests/test_api_scenarios.py::test_get_record_by_id[employees-GET]
+[2026-12-19 15:27:01.126909 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[employees-GET] [setup] PASSED (0.003s)
+[2026-12-19 15:27:01.172466 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[employees-GET] [call] PASSED (0.044s)
+[2026-12-19 15:27:01.175481 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[employees-GET] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:01.177655 India Standard Time] START tests/test_api_scenarios.py::test_get_record_by_id[payments-GET]
+[2026-12-19 15:27:01.180293 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[payments-GET] [setup] PASSED (0.003s)
+[2026-12-19 15:27:01.220647 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[payments-GET] [call] PASSED (0.039s)
+[2026-12-19 15:27:01.224010 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[payments-GET] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:01.226616 India Standard Time] START tests/test_api_scenarios.py::test_get_record_by_id[accounts-GET]
+[2026-12-19 15:27:01.229618 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[accounts-GET] [setup] PASSED (0.003s)
+[2026-12-19 15:27:01.268148 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[accounts-GET] [call] PASSED (0.037s)
+[2026-12-19 15:27:01.272843 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[accounts-GET] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:01.275205 India Standard Time] START tests/test_api_scenarios.py::test_get_record_by_id[patients-GET]
+[2026-12-19 15:27:01.278563 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[patients-GET] [setup] PASSED (0.003s)
+[2026-12-19 15:27:01.319548 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[patients-GET] [call] PASSED (0.039s)
+[2026-12-19 15:27:01.322621 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[patients-GET] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:01.325483 India Standard Time] START tests/test_api_scenarios.py::test_get_record_by_id[flights-GET]
+[2026-12-19 15:27:01.328441 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[flights-GET] [setup] PASSED (0.003s)
+[2026-12-19 15:27:01.363246 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[flights-GET] [call] PASSED (0.033s)
+[2026-12-19 15:27:01.366107 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[flights-GET] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:01.368844 India Standard Time] START tests/test_api_scenarios.py::test_get_record_by_id[books-GET]
+[2026-12-19 15:27:01.371168 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[books-GET] [setup] PASSED (0.002s)
+[2026-12-19 15:27:01.404978 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[books-GET] [call] PASSED (0.033s)
+[2026-12-19 15:27:01.406634 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[books-GET] [teardown] PASSED (0.000s)
+[2026-12-19 15:27:01.407876 India Standard Time] START tests/test_api_scenarios.py::test_get_record_by_id[inventory-GET]
+[2026-12-19 15:27:01.409375 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[inventory-GET] [setup] PASSED (0.001s)
+[2026-12-19 15:27:01.444547 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[inventory-GET] [call] PASSED (0.034s)
+[2026-12-19 15:27:01.446497 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[inventory-GET] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:01.447787 India Standard Time] START tests/test_api_scenarios.py::test_get_record_by_id[notifications-GET]
+[2026-12-19 15:27:01.448835 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[notifications-GET] [setup] PASSED (0.001s)
+[2026-12-19 15:27:01.480722 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[notifications-GET] [call] PASSED (0.031s)
+[2026-12-19 15:27:01.483083 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[notifications-GET] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:01.485688 India Standard Time] START tests/test_api_scenarios.py::test_get_record_by_id[carts-GET]
+[2026-12-19 15:27:01.488253 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[carts-GET] [setup] PASSED (0.003s)
+[2026-12-19 15:27:01.522240 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[carts-GET] [call] PASSED (0.033s)
+[2026-12-19 15:27:01.524805 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[carts-GET] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:01.527743 India Standard Time] START tests/test_api_scenarios.py::test_get_record_by_id[reports-GET]
+[2026-12-19 15:27:01.530510 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[reports-GET] [setup] PASSED (0.003s)
+[2026-12-19 15:27:01.565268 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[reports-GET] [call] PASSED (0.034s)
+[2026-12-19 15:27:01.567997 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[reports-GET] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:01.570586 India Standard Time] START tests/test_api_scenarios.py::test_get_record_by_id[webhooks-GET]
+[2026-12-19 15:27:01.573123 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[webhooks-GET] [setup] PASSED (0.003s)
+[2026-12-19 15:27:01.620043 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[webhooks-GET] [call] PASSED (0.045s)
+[2026-12-19 15:27:01.622558 India Standard Time] tests/test_api_scenarios.py::test_get_record_by_id[webhooks-GET] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:01.624110 India Standard Time] START tests/test_api_scenarios.py::test_create_record[users-CREATE]
+[2026-12-19 15:27:01.625698 India Standard Time] tests/test_api_scenarios.py::test_create_record[users-CREATE] [setup] PASSED (0.002s)
+[2026-12-19 15:27:01.666473 India Standard Time] tests/test_api_scenarios.py::test_create_record[users-CREATE] [call] PASSED (0.040s)
+[2026-12-19 15:27:01.669747 India Standard Time] tests/test_api_scenarios.py::test_create_record[users-CREATE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:01.671365 India Standard Time] START tests/test_api_scenarios.py::test_create_record[products-CREATE]
+[2026-12-19 15:27:01.673291 India Standard Time] tests/test_api_scenarios.py::test_create_record[products-CREATE] [setup] PASSED (0.002s)
+[2026-12-19 15:27:01.716936 India Standard Time] tests/test_api_scenarios.py::test_create_record[products-CREATE] [call] PASSED (0.042s)
+[2026-12-19 15:27:01.719984 India Standard Time] tests/test_api_scenarios.py::test_create_record[products-CREATE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:01.721595 India Standard Time] START tests/test_api_scenarios.py::test_create_record[orders-CREATE]
+[2026-12-19 15:27:01.723419 India Standard Time] tests/test_api_scenarios.py::test_create_record[orders-CREATE] [setup] PASSED (0.002s)
+[2026-12-19 15:27:01.759738 India Standard Time] tests/test_api_scenarios.py::test_create_record[orders-CREATE] [call] PASSED (0.035s)
+[2026-12-19 15:27:01.763178 India Standard Time] tests/test_api_scenarios.py::test_create_record[orders-CREATE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:01.766019 India Standard Time] START tests/test_api_scenarios.py::test_create_record[customers-CREATE]
+[2026-12-19 15:27:01.769148 India Standard Time] tests/test_api_scenarios.py::test_create_record[customers-CREATE] [setup] PASSED (0.003s)
+[2026-12-19 15:27:01.815853 India Standard Time] tests/test_api_scenarios.py::test_create_record[customers-CREATE] [call] PASSED (0.045s)
+[2026-12-19 15:27:01.818425 India Standard Time] tests/test_api_scenarios.py::test_create_record[customers-CREATE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:01.820397 India Standard Time] START tests/test_api_scenarios.py::test_create_record[employees-CREATE]
+[2026-12-19 15:27:01.821976 India Standard Time] tests/test_api_scenarios.py::test_create_record[employees-CREATE] [setup] PASSED (0.002s)
+[2026-12-19 15:27:01.863378 India Standard Time] tests/test_api_scenarios.py::test_create_record[employees-CREATE] [call] PASSED (0.040s)
+[2026-12-19 15:27:01.865639 India Standard Time] tests/test_api_scenarios.py::test_create_record[employees-CREATE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:01.867412 India Standard Time] START tests/test_api_scenarios.py::test_create_record[payments-CREATE]
+[2026-12-19 15:27:01.869870 India Standard Time] tests/test_api_scenarios.py::test_create_record[payments-CREATE] [setup] PASSED (0.003s)
+[2026-12-19 15:27:01.919521 India Standard Time] tests/test_api_scenarios.py::test_create_record[payments-CREATE] [call] PASSED (0.048s)
+[2026-12-19 15:27:01.924692 India Standard Time] tests/test_api_scenarios.py::test_create_record[payments-CREATE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:01.927529 India Standard Time] START tests/test_api_scenarios.py::test_create_record[accounts-CREATE]
+[2026-12-19 15:27:01.931144 India Standard Time] tests/test_api_scenarios.py::test_create_record[accounts-CREATE] [setup] PASSED (0.004s)
+[2026-12-19 15:27:01.978017 India Standard Time] tests/test_api_scenarios.py::test_create_record[accounts-CREATE] [call] PASSED (0.045s)
+[2026-12-19 15:27:01.983882 India Standard Time] tests/test_api_scenarios.py::test_create_record[accounts-CREATE] [teardown] PASSED (0.002s)
+[2026-12-19 15:27:01.987727 India Standard Time] START tests/test_api_scenarios.py::test_create_record[patients-CREATE]
+[2026-12-19 15:27:01.991442 India Standard Time] tests/test_api_scenarios.py::test_create_record[patients-CREATE] [setup] PASSED (0.004s)
+[2026-12-19 15:27:02.033186 India Standard Time] tests/test_api_scenarios.py::test_create_record[patients-CREATE] [call] PASSED (0.040s)
+[2026-12-19 15:27:02.038308 India Standard Time] tests/test_api_scenarios.py::test_create_record[patients-CREATE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:02.041350 India Standard Time] START tests/test_api_scenarios.py::test_create_record[flights-CREATE]
+[2026-12-19 15:27:02.044933 India Standard Time] tests/test_api_scenarios.py::test_create_record[flights-CREATE] [setup] PASSED (0.004s)
+[2026-12-19 15:27:02.088036 India Standard Time] tests/test_api_scenarios.py::test_create_record[flights-CREATE] [call] PASSED (0.041s)
+[2026-12-19 15:27:02.091399 India Standard Time] tests/test_api_scenarios.py::test_create_record[flights-CREATE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:02.094467 India Standard Time] START tests/test_api_scenarios.py::test_create_record[books-CREATE]
+[2026-12-19 15:27:02.097915 India Standard Time] tests/test_api_scenarios.py::test_create_record[books-CREATE] [setup] PASSED (0.003s)
+[2026-12-19 15:27:02.140048 India Standard Time] tests/test_api_scenarios.py::test_create_record[books-CREATE] [call] PASSED (0.040s)
+[2026-12-19 15:27:02.143657 India Standard Time] tests/test_api_scenarios.py::test_create_record[books-CREATE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:02.146804 India Standard Time] START tests/test_api_scenarios.py::test_create_record[inventory-CREATE]
+[2026-12-19 15:27:02.150310 India Standard Time] tests/test_api_scenarios.py::test_create_record[inventory-CREATE] [setup] PASSED (0.003s)
+[2026-12-19 15:27:02.198911 India Standard Time] tests/test_api_scenarios.py::test_create_record[inventory-CREATE] [call] PASSED (0.046s)
+[2026-12-19 15:27:02.203025 India Standard Time] tests/test_api_scenarios.py::test_create_record[inventory-CREATE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:02.205385 India Standard Time] START tests/test_api_scenarios.py::test_create_record[notifications-CREATE]
+[2026-12-19 15:27:02.210863 India Standard Time] tests/test_api_scenarios.py::test_create_record[notifications-CREATE] [setup] PASSED (0.005s)
+[2026-12-19 15:27:02.253740 India Standard Time] tests/test_api_scenarios.py::test_create_record[notifications-CREATE] [call] PASSED (0.040s)
+[2026-12-19 15:27:02.260046 India Standard Time] tests/test_api_scenarios.py::test_create_record[notifications-CREATE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:02.262500 India Standard Time] START tests/test_api_scenarios.py::test_create_record[carts-CREATE]
+[2026-12-19 15:27:02.266075 India Standard Time] tests/test_api_scenarios.py::test_create_record[carts-CREATE] [setup] PASSED (0.003s)
+[2026-12-19 15:27:02.307272 India Standard Time] tests/test_api_scenarios.py::test_create_record[carts-CREATE] [call] PASSED (0.039s)
+[2026-12-19 15:27:02.309562 India Standard Time] tests/test_api_scenarios.py::test_create_record[carts-CREATE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:02.311310 India Standard Time] START tests/test_api_scenarios.py::test_create_record[reports-CREATE]
+[2026-12-19 15:27:02.313388 India Standard Time] tests/test_api_scenarios.py::test_create_record[reports-CREATE] [setup] PASSED (0.002s)
+[2026-12-19 15:27:02.348575 India Standard Time] tests/test_api_scenarios.py::test_create_record[reports-CREATE] [call] PASSED (0.034s)
+[2026-12-19 15:27:02.350320 India Standard Time] tests/test_api_scenarios.py::test_create_record[reports-CREATE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:02.352046 India Standard Time] START tests/test_api_scenarios.py::test_create_record[webhooks-CREATE]
+[2026-12-19 15:27:02.353688 India Standard Time] tests/test_api_scenarios.py::test_create_record[webhooks-CREATE] [setup] PASSED (0.002s)
+[2026-12-19 15:27:02.401992 India Standard Time] tests/test_api_scenarios.py::test_create_record[webhooks-CREATE] [call] PASSED (0.048s)
+[2026-12-19 15:27:02.404426 India Standard Time] tests/test_api_scenarios.py::test_create_record[webhooks-CREATE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:02.405976 India Standard Time] START tests/test_api_scenarios.py::test_replace_record[users-PUT]
+[2026-12-19 15:27:02.407547 India Standard Time] tests/test_api_scenarios.py::test_replace_record[users-PUT] [setup] PASSED (0.002s)
+[2026-12-19 15:27:02.443978 India Standard Time] tests/test_api_scenarios.py::test_replace_record[users-PUT] [call] PASSED (0.035s)
+[2026-12-19 15:27:02.446093 India Standard Time] tests/test_api_scenarios.py::test_replace_record[users-PUT] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:02.447488 India Standard Time] START tests/test_api_scenarios.py::test_replace_record[products-PUT]
+[2026-12-19 15:27:02.449932 India Standard Time] tests/test_api_scenarios.py::test_replace_record[products-PUT] [setup] PASSED (0.002s)
+[2026-12-19 15:27:02.486543 India Standard Time] tests/test_api_scenarios.py::test_replace_record[products-PUT] [call] PASSED (0.035s)
+[2026-12-19 15:27:02.488945 India Standard Time] tests/test_api_scenarios.py::test_replace_record[products-PUT] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:02.492027 India Standard Time] START tests/test_api_scenarios.py::test_replace_record[orders-PUT]
+[2026-12-19 15:27:02.494652 India Standard Time] tests/test_api_scenarios.py::test_replace_record[orders-PUT] [setup] PASSED (0.003s)
+[2026-12-19 15:27:02.775320 India Standard Time] tests/test_api_scenarios.py::test_replace_record[orders-PUT] [call] PASSED (0.279s)
+[2026-12-19 15:27:02.778819 India Standard Time] tests/test_api_scenarios.py::test_replace_record[orders-PUT] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:02.781814 India Standard Time] START tests/test_api_scenarios.py::test_replace_record[customers-PUT]
+[2026-12-19 15:27:02.784484 India Standard Time] tests/test_api_scenarios.py::test_replace_record[customers-PUT] [setup] PASSED (0.003s)
+[2026-12-19 15:27:02.839014 India Standard Time] tests/test_api_scenarios.py::test_replace_record[customers-PUT] [call] PASSED (0.053s)
+[2026-12-19 15:27:02.842934 India Standard Time] tests/test_api_scenarios.py::test_replace_record[customers-PUT] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:02.845163 India Standard Time] START tests/test_api_scenarios.py::test_replace_record[employees-PUT]
+[2026-12-19 15:27:02.847825 India Standard Time] tests/test_api_scenarios.py::test_replace_record[employees-PUT] [setup] PASSED (0.003s)
+[2026-12-19 15:27:02.890184 India Standard Time] tests/test_api_scenarios.py::test_replace_record[employees-PUT] [call] PASSED (0.041s)
+[2026-12-19 15:27:02.893807 India Standard Time] tests/test_api_scenarios.py::test_replace_record[employees-PUT] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:02.897549 India Standard Time] START tests/test_api_scenarios.py::test_replace_record[payments-PUT]
+[2026-12-19 15:27:02.903832 India Standard Time] tests/test_api_scenarios.py::test_replace_record[payments-PUT] [setup] PASSED (0.006s)
+[2026-12-19 15:27:02.945958 India Standard Time] tests/test_api_scenarios.py::test_replace_record[payments-PUT] [call] PASSED (0.039s)
+[2026-12-19 15:27:02.949551 India Standard Time] tests/test_api_scenarios.py::test_replace_record[payments-PUT] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:02.952235 India Standard Time] START tests/test_api_scenarios.py::test_replace_record[accounts-PUT]
+[2026-12-19 15:27:02.957768 India Standard Time] tests/test_api_scenarios.py::test_replace_record[accounts-PUT] [setup] PASSED (0.005s)
+[2026-12-19 15:27:03.005994 India Standard Time] tests/test_api_scenarios.py::test_replace_record[accounts-PUT] [call] PASSED (0.046s)
+[2026-12-19 15:27:03.009897 India Standard Time] tests/test_api_scenarios.py::test_replace_record[accounts-PUT] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:03.013004 India Standard Time] START tests/test_api_scenarios.py::test_replace_record[patients-PUT]
+[2026-12-19 15:27:03.017213 India Standard Time] tests/test_api_scenarios.py::test_replace_record[patients-PUT] [setup] PASSED (0.004s)
+[2026-12-19 15:27:03.057437 India Standard Time] tests/test_api_scenarios.py::test_replace_record[patients-PUT] [call] PASSED (0.038s)
+[2026-12-19 15:27:03.062316 India Standard Time] tests/test_api_scenarios.py::test_replace_record[patients-PUT] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:03.065395 India Standard Time] START tests/test_api_scenarios.py::test_replace_record[flights-PUT]
+[2026-12-19 15:27:03.069285 India Standard Time] tests/test_api_scenarios.py::test_replace_record[flights-PUT] [setup] PASSED (0.004s)
+[2026-12-19 15:27:03.121285 India Standard Time] tests/test_api_scenarios.py::test_replace_record[flights-PUT] [call] PASSED (0.050s)
+[2026-12-19 15:27:03.126169 India Standard Time] tests/test_api_scenarios.py::test_replace_record[flights-PUT] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:03.128407 India Standard Time] START tests/test_api_scenarios.py::test_replace_record[books-PUT]
+[2026-12-19 15:27:03.131256 India Standard Time] tests/test_api_scenarios.py::test_replace_record[books-PUT] [setup] PASSED (0.003s)
+[2026-12-19 15:27:03.171371 India Standard Time] tests/test_api_scenarios.py::test_replace_record[books-PUT] [call] PASSED (0.038s)
+[2026-12-19 15:27:03.174850 India Standard Time] tests/test_api_scenarios.py::test_replace_record[books-PUT] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:03.177395 India Standard Time] START tests/test_api_scenarios.py::test_replace_record[inventory-PUT]
+[2026-12-19 15:27:03.180421 India Standard Time] tests/test_api_scenarios.py::test_replace_record[inventory-PUT] [setup] PASSED (0.003s)
+[2026-12-19 15:27:03.221770 India Standard Time] tests/test_api_scenarios.py::test_replace_record[inventory-PUT] [call] PASSED (0.040s)
+[2026-12-19 15:27:03.225475 India Standard Time] tests/test_api_scenarios.py::test_replace_record[inventory-PUT] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:03.228240 India Standard Time] START tests/test_api_scenarios.py::test_replace_record[notifications-PUT]
+[2026-12-19 15:27:03.231255 India Standard Time] tests/test_api_scenarios.py::test_replace_record[notifications-PUT] [setup] PASSED (0.003s)
+[2026-12-19 15:27:03.270955 India Standard Time] tests/test_api_scenarios.py::test_replace_record[notifications-PUT] [call] PASSED (0.038s)
+[2026-12-19 15:27:03.274716 India Standard Time] tests/test_api_scenarios.py::test_replace_record[notifications-PUT] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:03.277762 India Standard Time] START tests/test_api_scenarios.py::test_replace_record[carts-PUT]
+[2026-12-19 15:27:03.280887 India Standard Time] tests/test_api_scenarios.py::test_replace_record[carts-PUT] [setup] PASSED (0.003s)
+[2026-12-19 15:27:03.324446 India Standard Time] tests/test_api_scenarios.py::test_replace_record[carts-PUT] [call] PASSED (0.042s)
+[2026-12-19 15:27:03.327172 India Standard Time] tests/test_api_scenarios.py::test_replace_record[carts-PUT] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:03.329764 India Standard Time] START tests/test_api_scenarios.py::test_replace_record[reports-PUT]
+[2026-12-19 15:27:03.334038 India Standard Time] tests/test_api_scenarios.py::test_replace_record[reports-PUT] [setup] PASSED (0.004s)
+[2026-12-19 15:27:03.371654 India Standard Time] tests/test_api_scenarios.py::test_replace_record[reports-PUT] [call] PASSED (0.035s)
+[2026-12-19 15:27:03.374105 India Standard Time] tests/test_api_scenarios.py::test_replace_record[reports-PUT] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:03.375998 India Standard Time] START tests/test_api_scenarios.py::test_replace_record[webhooks-PUT]
+[2026-12-19 15:27:03.379896 India Standard Time] tests/test_api_scenarios.py::test_replace_record[webhooks-PUT] [setup] PASSED (0.004s)
+[2026-12-19 15:27:03.416512 India Standard Time] tests/test_api_scenarios.py::test_replace_record[webhooks-PUT] [call] PASSED (0.035s)
+[2026-12-19 15:27:03.420249 India Standard Time] tests/test_api_scenarios.py::test_replace_record[webhooks-PUT] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:03.422422 India Standard Time] START tests/test_api_scenarios.py::test_patch_record[users-PATCH]
+[2026-12-19 15:27:03.424875 India Standard Time] tests/test_api_scenarios.py::test_patch_record[users-PATCH] [setup] PASSED (0.002s)
+[2026-12-19 15:27:03.459419 India Standard Time] tests/test_api_scenarios.py::test_patch_record[users-PATCH] [call] PASSED (0.033s)
+[2026-12-19 15:27:03.462212 India Standard Time] tests/test_api_scenarios.py::test_patch_record[users-PATCH] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:03.464902 India Standard Time] START tests/test_api_scenarios.py::test_patch_record[products-PATCH]
+[2026-12-19 15:27:03.469081 India Standard Time] tests/test_api_scenarios.py::test_patch_record[products-PATCH] [setup] PASSED (0.004s)
+[2026-12-19 15:27:03.505735 India Standard Time] tests/test_api_scenarios.py::test_patch_record[products-PATCH] [call] PASSED (0.035s)
+[2026-12-19 15:27:03.509033 India Standard Time] tests/test_api_scenarios.py::test_patch_record[products-PATCH] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:03.512272 India Standard Time] START tests/test_api_scenarios.py::test_patch_record[orders-PATCH]
+[2026-12-19 15:27:03.515046 India Standard Time] tests/test_api_scenarios.py::test_patch_record[orders-PATCH] [setup] PASSED (0.003s)
+[2026-12-19 15:27:03.551614 India Standard Time] tests/test_api_scenarios.py::test_patch_record[orders-PATCH] [call] PASSED (0.035s)
+[2026-12-19 15:27:03.553923 India Standard Time] tests/test_api_scenarios.py::test_patch_record[orders-PATCH] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:03.555454 India Standard Time] START tests/test_api_scenarios.py::test_patch_record[customers-PATCH]
+[2026-12-19 15:27:03.557130 India Standard Time] tests/test_api_scenarios.py::test_patch_record[customers-PATCH] [setup] PASSED (0.002s)
+[2026-12-19 15:27:03.596589 India Standard Time] tests/test_api_scenarios.py::test_patch_record[customers-PATCH] [call] PASSED (0.038s)
+[2026-12-19 15:27:03.598979 India Standard Time] tests/test_api_scenarios.py::test_patch_record[customers-PATCH] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:03.601488 India Standard Time] START tests/test_api_scenarios.py::test_patch_record[employees-PATCH]
+[2026-12-19 15:27:03.603988 India Standard Time] tests/test_api_scenarios.py::test_patch_record[employees-PATCH] [setup] PASSED (0.003s)
+[2026-12-19 15:27:03.640332 India Standard Time] tests/test_api_scenarios.py::test_patch_record[employees-PATCH] [call] PASSED (0.035s)
+[2026-12-19 15:27:03.642697 India Standard Time] tests/test_api_scenarios.py::test_patch_record[employees-PATCH] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:03.644501 India Standard Time] START tests/test_api_scenarios.py::test_patch_record[payments-PATCH]
+[2026-12-19 15:27:03.646726 India Standard Time] tests/test_api_scenarios.py::test_patch_record[payments-PATCH] [setup] PASSED (0.002s)
+[2026-12-19 15:27:03.685672 India Standard Time] tests/test_api_scenarios.py::test_patch_record[payments-PATCH] [call] PASSED (0.037s)
+[2026-12-19 15:27:03.688193 India Standard Time] tests/test_api_scenarios.py::test_patch_record[payments-PATCH] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:03.689988 India Standard Time] START tests/test_api_scenarios.py::test_patch_record[accounts-PATCH]
+[2026-12-19 15:27:03.693158 India Standard Time] tests/test_api_scenarios.py::test_patch_record[accounts-PATCH] [setup] PASSED (0.003s)
+[2026-12-19 15:27:03.733056 India Standard Time] tests/test_api_scenarios.py::test_patch_record[accounts-PATCH] [call] PASSED (0.037s)
+[2026-12-19 15:27:03.736078 India Standard Time] tests/test_api_scenarios.py::test_patch_record[accounts-PATCH] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:03.738399 India Standard Time] START tests/test_api_scenarios.py::test_patch_record[patients-PATCH]
+[2026-12-19 15:27:03.740996 India Standard Time] tests/test_api_scenarios.py::test_patch_record[patients-PATCH] [setup] PASSED (0.003s)
+[2026-12-19 15:27:03.777386 India Standard Time] tests/test_api_scenarios.py::test_patch_record[patients-PATCH] [call] PASSED (0.035s)
+[2026-12-19 15:27:03.780327 India Standard Time] tests/test_api_scenarios.py::test_patch_record[patients-PATCH] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:03.781899 India Standard Time] START tests/test_api_scenarios.py::test_patch_record[flights-PATCH]
+[2026-12-19 15:27:03.784571 India Standard Time] tests/test_api_scenarios.py::test_patch_record[flights-PATCH] [setup] PASSED (0.003s)
+[2026-12-19 15:27:03.821802 India Standard Time] tests/test_api_scenarios.py::test_patch_record[flights-PATCH] [call] PASSED (0.036s)
+[2026-12-19 15:27:03.824520 India Standard Time] tests/test_api_scenarios.py::test_patch_record[flights-PATCH] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:03.827420 India Standard Time] START tests/test_api_scenarios.py::test_patch_record[books-PATCH]
+[2026-12-19 15:27:03.830926 India Standard Time] tests/test_api_scenarios.py::test_patch_record[books-PATCH] [setup] PASSED (0.004s)
+[2026-12-19 15:27:03.870076 India Standard Time] tests/test_api_scenarios.py::test_patch_record[books-PATCH] [call] PASSED (0.038s)
+[2026-12-19 15:27:03.873005 India Standard Time] tests/test_api_scenarios.py::test_patch_record[books-PATCH] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:03.875161 India Standard Time] START tests/test_api_scenarios.py::test_patch_record[inventory-PATCH]
+[2026-12-19 15:27:03.878002 India Standard Time] tests/test_api_scenarios.py::test_patch_record[inventory-PATCH] [setup] PASSED (0.003s)
+[2026-12-19 15:27:03.919654 India Standard Time] tests/test_api_scenarios.py::test_patch_record[inventory-PATCH] [call] PASSED (0.040s)
+[2026-12-19 15:27:03.922252 India Standard Time] tests/test_api_scenarios.py::test_patch_record[inventory-PATCH] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:03.924544 India Standard Time] START tests/test_api_scenarios.py::test_patch_record[notifications-PATCH]
+[2026-12-19 15:27:03.926981 India Standard Time] tests/test_api_scenarios.py::test_patch_record[notifications-PATCH] [setup] PASSED (0.002s)
+[2026-12-19 15:27:03.962725 India Standard Time] tests/test_api_scenarios.py::test_patch_record[notifications-PATCH] [call] PASSED (0.034s)
+[2026-12-19 15:27:03.965119 India Standard Time] tests/test_api_scenarios.py::test_patch_record[notifications-PATCH] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:03.967807 India Standard Time] START tests/test_api_scenarios.py::test_patch_record[carts-PATCH]
+[2026-12-19 15:27:03.970436 India Standard Time] tests/test_api_scenarios.py::test_patch_record[carts-PATCH] [setup] PASSED (0.003s)
+[2026-12-19 15:27:04.015149 India Standard Time] tests/test_api_scenarios.py::test_patch_record[carts-PATCH] [call] PASSED (0.043s)
+[2026-12-19 15:27:04.018418 India Standard Time] tests/test_api_scenarios.py::test_patch_record[carts-PATCH] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:04.020293 India Standard Time] START tests/test_api_scenarios.py::test_patch_record[reports-PATCH]
+[2026-12-19 15:27:04.022204 India Standard Time] tests/test_api_scenarios.py::test_patch_record[reports-PATCH] [setup] PASSED (0.002s)
+[2026-12-19 15:27:04.055143 India Standard Time] tests/test_api_scenarios.py::test_patch_record[reports-PATCH] [call] PASSED (0.032s)
+[2026-12-19 15:27:04.059112 India Standard Time] tests/test_api_scenarios.py::test_patch_record[reports-PATCH] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:04.061183 India Standard Time] START tests/test_api_scenarios.py::test_patch_record[webhooks-PATCH]
+[2026-12-19 15:27:04.064098 India Standard Time] tests/test_api_scenarios.py::test_patch_record[webhooks-PATCH] [setup] PASSED (0.003s)
+[2026-12-19 15:27:04.108580 India Standard Time] tests/test_api_scenarios.py::test_patch_record[webhooks-PATCH] [call] PASSED (0.042s)
+[2026-12-19 15:27:04.111396 India Standard Time] tests/test_api_scenarios.py::test_patch_record[webhooks-PATCH] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:04.112986 India Standard Time] START tests/test_api_scenarios.py::test_delete_record[users-DELETE]
+[2026-12-19 15:27:04.114645 India Standard Time] tests/test_api_scenarios.py::test_delete_record[users-DELETE] [setup] PASSED (0.002s)
+[2026-12-19 15:27:04.147552 India Standard Time] tests/test_api_scenarios.py::test_delete_record[users-DELETE] [call] PASSED (0.032s)
+[2026-12-19 15:27:04.150153 India Standard Time] tests/test_api_scenarios.py::test_delete_record[users-DELETE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:04.152009 India Standard Time] START tests/test_api_scenarios.py::test_delete_record[products-DELETE]
+[2026-12-19 15:27:04.154540 India Standard Time] tests/test_api_scenarios.py::test_delete_record[products-DELETE] [setup] PASSED (0.003s)
+[2026-12-19 15:27:04.192072 India Standard Time] tests/test_api_scenarios.py::test_delete_record[products-DELETE] [call] PASSED (0.036s)
+[2026-12-19 15:27:04.194648 India Standard Time] tests/test_api_scenarios.py::test_delete_record[products-DELETE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:04.196556 India Standard Time] START tests/test_api_scenarios.py::test_delete_record[orders-DELETE]
+[2026-12-19 15:27:04.199912 India Standard Time] tests/test_api_scenarios.py::test_delete_record[orders-DELETE] [setup] PASSED (0.003s)
+[2026-12-19 15:27:04.230934 India Standard Time] tests/test_api_scenarios.py::test_delete_record[orders-DELETE] [call] PASSED (0.030s)
+[2026-12-19 15:27:04.233660 India Standard Time] tests/test_api_scenarios.py::test_delete_record[orders-DELETE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:04.236361 India Standard Time] START tests/test_api_scenarios.py::test_delete_record[customers-DELETE]
+[2026-12-19 15:27:04.238722 India Standard Time] tests/test_api_scenarios.py::test_delete_record[customers-DELETE] [setup] PASSED (0.002s)
+[2026-12-19 15:27:04.270410 India Standard Time] tests/test_api_scenarios.py::test_delete_record[customers-DELETE] [call] PASSED (0.030s)
+[2026-12-19 15:27:04.272522 India Standard Time] tests/test_api_scenarios.py::test_delete_record[customers-DELETE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:04.274266 India Standard Time] START tests/test_api_scenarios.py::test_delete_record[employees-DELETE]
+[2026-12-19 15:27:04.276706 India Standard Time] tests/test_api_scenarios.py::test_delete_record[employees-DELETE] [setup] PASSED (0.002s)
+[2026-12-19 15:27:04.309866 India Standard Time] tests/test_api_scenarios.py::test_delete_record[employees-DELETE] [call] PASSED (0.032s)
+[2026-12-19 15:27:04.312354 India Standard Time] tests/test_api_scenarios.py::test_delete_record[employees-DELETE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:04.313943 India Standard Time] START tests/test_api_scenarios.py::test_delete_record[payments-DELETE]
+[2026-12-19 15:27:04.315808 India Standard Time] tests/test_api_scenarios.py::test_delete_record[payments-DELETE] [setup] PASSED (0.002s)
+[2026-12-19 15:27:04.350819 India Standard Time] tests/test_api_scenarios.py::test_delete_record[payments-DELETE] [call] PASSED (0.034s)
+[2026-12-19 15:27:04.353757 India Standard Time] tests/test_api_scenarios.py::test_delete_record[payments-DELETE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:04.355887 India Standard Time] START tests/test_api_scenarios.py::test_delete_record[accounts-DELETE]
+[2026-12-19 15:27:04.358164 India Standard Time] tests/test_api_scenarios.py::test_delete_record[accounts-DELETE] [setup] PASSED (0.002s)
+[2026-12-19 15:27:04.393862 India Standard Time] tests/test_api_scenarios.py::test_delete_record[accounts-DELETE] [call] PASSED (0.034s)
+[2026-12-19 15:27:04.397232 India Standard Time] tests/test_api_scenarios.py::test_delete_record[accounts-DELETE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:04.398916 India Standard Time] START tests/test_api_scenarios.py::test_delete_record[patients-DELETE]
+[2026-12-19 15:27:04.401463 India Standard Time] tests/test_api_scenarios.py::test_delete_record[patients-DELETE] [setup] PASSED (0.003s)
+[2026-12-19 15:27:04.432623 India Standard Time] tests/test_api_scenarios.py::test_delete_record[patients-DELETE] [call] PASSED (0.030s)
+[2026-12-19 15:27:04.435053 India Standard Time] tests/test_api_scenarios.py::test_delete_record[patients-DELETE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:04.436550 India Standard Time] START tests/test_api_scenarios.py::test_delete_record[flights-DELETE]
+[2026-12-19 15:27:04.438240 India Standard Time] tests/test_api_scenarios.py::test_delete_record[flights-DELETE] [setup] PASSED (0.002s)
+[2026-12-19 15:27:04.470906 India Standard Time] tests/test_api_scenarios.py::test_delete_record[flights-DELETE] [call] PASSED (0.031s)
+[2026-12-19 15:27:04.474962 India Standard Time] tests/test_api_scenarios.py::test_delete_record[flights-DELETE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:04.476940 India Standard Time] START tests/test_api_scenarios.py::test_delete_record[books-DELETE]
+[2026-12-19 15:27:04.478743 India Standard Time] tests/test_api_scenarios.py::test_delete_record[books-DELETE] [setup] PASSED (0.002s)
+[2026-12-19 15:27:04.512973 India Standard Time] tests/test_api_scenarios.py::test_delete_record[books-DELETE] [call] PASSED (0.033s)
+[2026-12-19 15:27:04.515004 India Standard Time] tests/test_api_scenarios.py::test_delete_record[books-DELETE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:04.516856 India Standard Time] START tests/test_api_scenarios.py::test_delete_record[inventory-DELETE]
+[2026-12-19 15:27:04.519502 India Standard Time] tests/test_api_scenarios.py::test_delete_record[inventory-DELETE] [setup] PASSED (0.003s)
+[2026-12-19 15:27:04.550340 India Standard Time] tests/test_api_scenarios.py::test_delete_record[inventory-DELETE] [call] PASSED (0.030s)
+[2026-12-19 15:27:04.553073 India Standard Time] tests/test_api_scenarios.py::test_delete_record[inventory-DELETE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:04.555202 India Standard Time] START tests/test_api_scenarios.py::test_delete_record[notifications-DELETE]
+[2026-12-19 15:27:04.557501 India Standard Time] tests/test_api_scenarios.py::test_delete_record[notifications-DELETE] [setup] PASSED (0.002s)
+[2026-12-19 15:27:04.596405 India Standard Time] tests/test_api_scenarios.py::test_delete_record[notifications-DELETE] [call] PASSED (0.037s)
+[2026-12-19 15:27:04.598901 India Standard Time] tests/test_api_scenarios.py::test_delete_record[notifications-DELETE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:04.600758 India Standard Time] START tests/test_api_scenarios.py::test_delete_record[carts-DELETE]
+[2026-12-19 15:27:04.602693 India Standard Time] tests/test_api_scenarios.py::test_delete_record[carts-DELETE] [setup] PASSED (0.002s)
+[2026-12-19 15:27:04.642522 India Standard Time] tests/test_api_scenarios.py::test_delete_record[carts-DELETE] [call] PASSED (0.039s)
+[2026-12-19 15:27:04.644598 India Standard Time] tests/test_api_scenarios.py::test_delete_record[carts-DELETE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:04.646242 India Standard Time] START tests/test_api_scenarios.py::test_delete_record[reports-DELETE]
+[2026-12-19 15:27:04.648097 India Standard Time] tests/test_api_scenarios.py::test_delete_record[reports-DELETE] [setup] PASSED (0.002s)
+[2026-12-19 15:27:04.680358 India Standard Time] tests/test_api_scenarios.py::test_delete_record[reports-DELETE] [call] PASSED (0.031s)
+[2026-12-19 15:27:04.683131 India Standard Time] tests/test_api_scenarios.py::test_delete_record[reports-DELETE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:04.684960 India Standard Time] START tests/test_api_scenarios.py::test_delete_record[webhooks-DELETE]
+[2026-12-19 15:27:04.686900 India Standard Time] tests/test_api_scenarios.py::test_delete_record[webhooks-DELETE] [setup] PASSED (0.002s)
+[2026-12-19 15:27:04.719225 India Standard Time] tests/test_api_scenarios.py::test_delete_record[webhooks-DELETE] [call] PASSED (0.031s)
+[2026-12-19 15:27:04.722793 India Standard Time] tests/test_api_scenarios.py::test_delete_record[webhooks-DELETE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:04.726540 India Standard Time] START tests/test_api_scenarios.py::test_bulk_create_records[users-BULK-POST]
+[2026-12-19 15:27:04.730550 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[users-BULK-POST] [setup] PASSED (0.004s)
+[2026-12-19 15:27:04.772458 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[users-BULK-POST] [call] PASSED (0.039s)
+[2026-12-19 15:27:04.775949 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[users-BULK-POST] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:04.778344 India Standard Time] START tests/test_api_scenarios.py::test_bulk_create_records[products-BULK-POST]
+[2026-12-19 15:27:04.780940 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[products-BULK-POST] [setup] PASSED (0.003s)
+[2026-12-19 15:27:04.823407 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[products-BULK-POST] [call] PASSED (0.040s)
+[2026-12-19 15:27:04.827349 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[products-BULK-POST] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:04.830087 India Standard Time] START tests/test_api_scenarios.py::test_bulk_create_records[orders-BULK-POST]
+[2026-12-19 15:27:04.833344 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[orders-BULK-POST] [setup] PASSED (0.003s)
+[2026-12-19 15:27:05.158751 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[orders-BULK-POST] [call] PASSED (0.323s)
+[2026-12-19 15:27:05.161145 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[orders-BULK-POST] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:05.163102 India Standard Time] START tests/test_api_scenarios.py::test_bulk_create_records[customers-BULK-POST]
+[2026-12-19 15:27:05.164931 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[customers-BULK-POST] [setup] PASSED (0.002s)
+[2026-12-19 15:27:05.218613 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[customers-BULK-POST] [call] PASSED (0.052s)
+[2026-12-19 15:27:05.221102 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[customers-BULK-POST] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:05.222964 India Standard Time] START tests/test_api_scenarios.py::test_bulk_create_records[employees-BULK-POST]
+[2026-12-19 15:27:05.225228 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[employees-BULK-POST] [setup] PASSED (0.002s)
+[2026-12-19 15:27:05.261621 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[employees-BULK-POST] [call] PASSED (0.035s)
+[2026-12-19 15:27:05.263688 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[employees-BULK-POST] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:05.265453 India Standard Time] START tests/test_api_scenarios.py::test_bulk_create_records[payments-BULK-POST]
+[2026-12-19 15:27:05.268133 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[payments-BULK-POST] [setup] PASSED (0.003s)
+[2026-12-19 15:27:05.304940 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[payments-BULK-POST] [call] PASSED (0.036s)
+[2026-12-19 15:27:05.307409 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[payments-BULK-POST] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:05.308976 India Standard Time] START tests/test_api_scenarios.py::test_bulk_create_records[accounts-BULK-POST]
+[2026-12-19 15:27:05.311670 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[accounts-BULK-POST] [setup] PASSED (0.002s)
+[2026-12-19 15:27:05.368809 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[accounts-BULK-POST] [call] PASSED (0.055s)
+[2026-12-19 15:27:05.371008 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[accounts-BULK-POST] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:05.372507 India Standard Time] START tests/test_api_scenarios.py::test_bulk_create_records[patients-BULK-POST]
+[2026-12-19 15:27:05.374504 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[patients-BULK-POST] [setup] PASSED (0.002s)
+[2026-12-19 15:27:05.419637 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[patients-BULK-POST] [call] PASSED (0.044s)
+[2026-12-19 15:27:05.423954 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[patients-BULK-POST] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:05.426664 India Standard Time] START tests/test_api_scenarios.py::test_bulk_create_records[flights-BULK-POST]
+[2026-12-19 15:27:05.429793 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[flights-BULK-POST] [setup] PASSED (0.003s)
+[2026-12-19 15:27:05.534726 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[flights-BULK-POST] [call] PASSED (0.103s)
+[2026-12-19 15:27:05.538609 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[flights-BULK-POST] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:05.541746 India Standard Time] START tests/test_api_scenarios.py::test_bulk_create_records[books-BULK-POST]
+[2026-12-19 15:27:05.545486 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[books-BULK-POST] [setup] PASSED (0.004s)
+[2026-12-19 15:27:05.593214 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[books-BULK-POST] [call] PASSED (0.045s)
+[2026-12-19 15:27:05.597455 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[books-BULK-POST] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:05.601129 India Standard Time] START tests/test_api_scenarios.py::test_bulk_create_records[inventory-BULK-POST]
+[2026-12-19 15:27:05.605169 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[inventory-BULK-POST] [setup] PASSED (0.004s)
+[2026-12-19 15:27:05.647011 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[inventory-BULK-POST] [call] PASSED (0.040s)
+[2026-12-19 15:27:05.651266 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[inventory-BULK-POST] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:05.654566 India Standard Time] START tests/test_api_scenarios.py::test_bulk_create_records[notifications-BULK-POST]
+[2026-12-19 15:27:05.658238 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[notifications-BULK-POST] [setup] PASSED (0.004s)
+[2026-12-19 15:27:05.703823 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[notifications-BULK-POST] [call] PASSED (0.043s)
+[2026-12-19 15:27:05.707727 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[notifications-BULK-POST] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:05.710762 India Standard Time] START tests/test_api_scenarios.py::test_bulk_create_records[carts-BULK-POST]
+[2026-12-19 15:27:05.714370 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[carts-BULK-POST] [setup] PASSED (0.004s)
+[2026-12-19 15:27:05.756807 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[carts-BULK-POST] [call] PASSED (0.040s)
+[2026-12-19 15:27:05.760148 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[carts-BULK-POST] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:05.762945 India Standard Time] START tests/test_api_scenarios.py::test_bulk_create_records[reports-BULK-POST]
+[2026-12-19 15:27:05.766695 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[reports-BULK-POST] [setup] PASSED (0.004s)
+[2026-12-19 15:27:05.809394 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[reports-BULK-POST] [call] PASSED (0.040s)
+[2026-12-19 15:27:05.813547 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[reports-BULK-POST] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:05.816640 India Standard Time] START tests/test_api_scenarios.py::test_bulk_create_records[webhooks-BULK-POST]
+[2026-12-19 15:27:05.819536 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[webhooks-BULK-POST] [setup] PASSED (0.003s)
+[2026-12-19 15:27:05.865737 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[webhooks-BULK-POST] [call] PASSED (0.044s)
+[2026-12-19 15:27:05.869546 India Standard Time] tests/test_api_scenarios.py::test_bulk_create_records[webhooks-BULK-POST] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:05.872785 India Standard Time] START tests/test_api_scenarios.py::test_bulk_delete_records[users-BULK-DELETE]
+[2026-12-19 15:27:05.877490 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[users-BULK-DELETE] [setup] PASSED (0.005s)
+[2026-12-19 15:27:05.916338 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[users-BULK-DELETE] [call] PASSED (0.037s)
+[2026-12-19 15:27:05.920220 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[users-BULK-DELETE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:05.922930 India Standard Time] START tests/test_api_scenarios.py::test_bulk_delete_records[products-BULK-DELETE]
+[2026-12-19 15:27:05.925936 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[products-BULK-DELETE] [setup] PASSED (0.003s)
+[2026-12-19 15:27:05.962429 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[products-BULK-DELETE] [call] PASSED (0.035s)
+[2026-12-19 15:27:05.967354 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[products-BULK-DELETE] [teardown] PASSED (0.002s)
+[2026-12-19 15:27:05.970362 India Standard Time] START tests/test_api_scenarios.py::test_bulk_delete_records[orders-BULK-DELETE]
+[2026-12-19 15:27:05.973402 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[orders-BULK-DELETE] [setup] PASSED (0.003s)
+[2026-12-19 15:27:06.010198 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[orders-BULK-DELETE] [call] PASSED (0.035s)
+[2026-12-19 15:27:06.013884 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[orders-BULK-DELETE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:06.017246 India Standard Time] START tests/test_api_scenarios.py::test_bulk_delete_records[customers-BULK-DELETE]
+[2026-12-19 15:27:06.020842 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[customers-BULK-DELETE] [setup] PASSED (0.004s)
+[2026-12-19 15:27:06.060810 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[customers-BULK-DELETE] [call] PASSED (0.038s)
+[2026-12-19 15:27:06.064505 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[customers-BULK-DELETE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:06.068504 India Standard Time] START tests/test_api_scenarios.py::test_bulk_delete_records[employees-BULK-DELETE]
+[2026-12-19 15:27:06.072369 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[employees-BULK-DELETE] [setup] PASSED (0.004s)
+[2026-12-19 15:27:06.125567 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[employees-BULK-DELETE] [call] PASSED (0.051s)
+[2026-12-19 15:27:06.129312 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[employees-BULK-DELETE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:06.132963 India Standard Time] START tests/test_api_scenarios.py::test_bulk_delete_records[payments-BULK-DELETE]
+[2026-12-19 15:27:06.137027 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[payments-BULK-DELETE] [setup] PASSED (0.004s)
+[2026-12-19 15:27:06.177004 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[payments-BULK-DELETE] [call] PASSED (0.038s)
+[2026-12-19 15:27:06.180943 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[payments-BULK-DELETE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:06.185032 India Standard Time] START tests/test_api_scenarios.py::test_bulk_delete_records[accounts-BULK-DELETE]
+[2026-12-19 15:27:06.187789 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[accounts-BULK-DELETE] [setup] PASSED (0.003s)
+[2026-12-19 15:27:06.287533 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[accounts-BULK-DELETE] [call] PASSED (0.098s)
+[2026-12-19 15:27:06.290874 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[accounts-BULK-DELETE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:06.293389 India Standard Time] START tests/test_api_scenarios.py::test_bulk_delete_records[patients-BULK-DELETE]
+[2026-12-19 15:27:06.296252 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[patients-BULK-DELETE] [setup] PASSED (0.003s)
+[2026-12-19 15:27:06.332217 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[patients-BULK-DELETE] [call] PASSED (0.034s)
+[2026-12-19 15:27:06.336054 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[patients-BULK-DELETE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:06.338290 India Standard Time] START tests/test_api_scenarios.py::test_bulk_delete_records[flights-BULK-DELETE]
+[2026-12-19 15:27:06.340742 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[flights-BULK-DELETE] [setup] PASSED (0.002s)
+[2026-12-19 15:27:06.380089 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[flights-BULK-DELETE] [call] PASSED (0.038s)
+[2026-12-19 15:27:06.384978 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[flights-BULK-DELETE] [teardown] PASSED (0.002s)
+[2026-12-19 15:27:06.387308 India Standard Time] START tests/test_api_scenarios.py::test_bulk_delete_records[books-BULK-DELETE]
+[2026-12-19 15:27:06.389826 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[books-BULK-DELETE] [setup] PASSED (0.003s)
+[2026-12-19 15:27:06.424974 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[books-BULK-DELETE] [call] PASSED (0.034s)
+[2026-12-19 15:27:06.428046 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[books-BULK-DELETE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:06.431662 India Standard Time] START tests/test_api_scenarios.py::test_bulk_delete_records[inventory-BULK-DELETE]
+[2026-12-19 15:27:06.436135 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[inventory-BULK-DELETE] [setup] PASSED (0.005s)
+[2026-12-19 15:27:06.475684 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[inventory-BULK-DELETE] [call] PASSED (0.037s)
+[2026-12-19 15:27:06.479425 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[inventory-BULK-DELETE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:06.482688 India Standard Time] START tests/test_api_scenarios.py::test_bulk_delete_records[notifications-BULK-DELETE]
+[2026-12-19 15:27:06.486834 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[notifications-BULK-DELETE] [setup] PASSED (0.004s)
+[2026-12-19 15:27:06.524792 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[notifications-BULK-DELETE] [call] PASSED (0.036s)
+[2026-12-19 15:27:06.528176 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[notifications-BULK-DELETE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:06.530740 India Standard Time] START tests/test_api_scenarios.py::test_bulk_delete_records[carts-BULK-DELETE]
+[2026-12-19 15:27:06.535194 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[carts-BULK-DELETE] [setup] PASSED (0.004s)
+[2026-12-19 15:27:06.572541 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[carts-BULK-DELETE] [call] PASSED (0.035s)
+[2026-12-19 15:27:06.575888 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[carts-BULK-DELETE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:06.578154 India Standard Time] START tests/test_api_scenarios.py::test_bulk_delete_records[reports-BULK-DELETE]
+[2026-12-19 15:27:06.581841 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[reports-BULK-DELETE] [setup] PASSED (0.004s)
+[2026-12-19 15:27:06.624020 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[reports-BULK-DELETE] [call] PASSED (0.039s)
+[2026-12-19 15:27:06.627071 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[reports-BULK-DELETE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:06.629385 India Standard Time] START tests/test_api_scenarios.py::test_bulk_delete_records[webhooks-BULK-DELETE]
+[2026-12-19 15:27:06.632791 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[webhooks-BULK-DELETE] [setup] PASSED (0.003s)
+[2026-12-19 15:27:06.673939 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[webhooks-BULK-DELETE] [call] PASSED (0.039s)
+[2026-12-19 15:27:06.677854 India Standard Time] tests/test_api_scenarios.py::test_bulk_delete_records[webhooks-BULK-DELETE] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:06.680844 India Standard Time] START tests/test_api_scenarios.py::test_unknown_record_returns_404[users-NOT-FOUND]
+[2026-12-19 15:27:06.685800 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[users-NOT-FOUND] [setup] PASSED (0.005s)
+[2026-12-19 15:27:06.728533 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[users-NOT-FOUND] [call] PASSED (0.041s)
+[2026-12-19 15:27:06.732710 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[users-NOT-FOUND] [teardown] PASSED (0.002s)
+[2026-12-19 15:27:06.735904 India Standard Time] START tests/test_api_scenarios.py::test_unknown_record_returns_404[products-NOT-FOUND]
+[2026-12-19 15:27:06.738650 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[products-NOT-FOUND] [setup] PASSED (0.003s)
+[2026-12-19 15:27:06.777484 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[products-NOT-FOUND] [call] PASSED (0.037s)
+[2026-12-19 15:27:06.781849 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[products-NOT-FOUND] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:06.785389 India Standard Time] START tests/test_api_scenarios.py::test_unknown_record_returns_404[orders-NOT-FOUND]
+[2026-12-19 15:27:06.788846 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[orders-NOT-FOUND] [setup] PASSED (0.003s)
+[2026-12-19 15:27:06.827937 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[orders-NOT-FOUND] [call] PASSED (0.037s)
+[2026-12-19 15:27:06.833031 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[orders-NOT-FOUND] [teardown] PASSED (0.002s)
+[2026-12-19 15:27:06.836170 India Standard Time] START tests/test_api_scenarios.py::test_unknown_record_returns_404[customers-NOT-FOUND]
+[2026-12-19 15:27:06.838990 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[customers-NOT-FOUND] [setup] PASSED (0.003s)
+[2026-12-19 15:27:06.878303 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[customers-NOT-FOUND] [call] PASSED (0.038s)
+[2026-12-19 15:27:06.882450 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[customers-NOT-FOUND] [teardown] PASSED (0.002s)
+[2026-12-19 15:27:06.886063 India Standard Time] START tests/test_api_scenarios.py::test_unknown_record_returns_404[employees-NOT-FOUND]
+[2026-12-19 15:27:06.889000 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[employees-NOT-FOUND] [setup] PASSED (0.003s)
+[2026-12-19 15:27:06.928653 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[employees-NOT-FOUND] [call] PASSED (0.038s)
+[2026-12-19 15:27:06.934127 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[employees-NOT-FOUND] [teardown] PASSED (0.002s)
+[2026-12-19 15:27:06.937324 India Standard Time] START tests/test_api_scenarios.py::test_unknown_record_returns_404[payments-NOT-FOUND]
+[2026-12-19 15:27:06.941089 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[payments-NOT-FOUND] [setup] PASSED (0.004s)
+[2026-12-19 15:27:06.977272 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[payments-NOT-FOUND] [call] PASSED (0.034s)
+[2026-12-19 15:27:06.982721 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[payments-NOT-FOUND] [teardown] PASSED (0.002s)
+[2026-12-19 15:27:06.986078 India Standard Time] START tests/test_api_scenarios.py::test_unknown_record_returns_404[accounts-NOT-FOUND]
+[2026-12-19 15:27:06.988817 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[accounts-NOT-FOUND] [setup] PASSED (0.003s)
+[2026-12-19 15:27:07.027644 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[accounts-NOT-FOUND] [call] PASSED (0.037s)
+[2026-12-19 15:27:07.031380 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[accounts-NOT-FOUND] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:07.034861 India Standard Time] START tests/test_api_scenarios.py::test_unknown_record_returns_404[patients-NOT-FOUND]
+[2026-12-19 15:27:07.038163 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[patients-NOT-FOUND] [setup] PASSED (0.003s)
+[2026-12-19 15:27:07.076053 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[patients-NOT-FOUND] [call] PASSED (0.036s)
+[2026-12-19 15:27:07.079772 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[patients-NOT-FOUND] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:07.082888 India Standard Time] START tests/test_api_scenarios.py::test_unknown_record_returns_404[flights-NOT-FOUND]
+[2026-12-19 15:27:07.086102 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[flights-NOT-FOUND] [setup] PASSED (0.003s)
+[2026-12-19 15:27:07.125333 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[flights-NOT-FOUND] [call] PASSED (0.038s)
+[2026-12-19 15:27:07.128674 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[flights-NOT-FOUND] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:07.131818 India Standard Time] START tests/test_api_scenarios.py::test_unknown_record_returns_404[books-NOT-FOUND]
+[2026-12-19 15:27:07.135459 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[books-NOT-FOUND] [setup] PASSED (0.004s)
+[2026-12-19 15:27:07.176500 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[books-NOT-FOUND] [call] PASSED (0.039s)
+[2026-12-19 15:27:07.180253 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[books-NOT-FOUND] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:07.183850 India Standard Time] START tests/test_api_scenarios.py::test_unknown_record_returns_404[inventory-NOT-FOUND]
+[2026-12-19 15:27:07.187818 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[inventory-NOT-FOUND] [setup] PASSED (0.004s)
+[2026-12-19 15:27:07.228141 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[inventory-NOT-FOUND] [call] PASSED (0.038s)
+[2026-12-19 15:27:07.232127 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[inventory-NOT-FOUND] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:07.235545 India Standard Time] START tests/test_api_scenarios.py::test_unknown_record_returns_404[notifications-NOT-FOUND]
+[2026-12-19 15:27:07.238320 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[notifications-NOT-FOUND] [setup] PASSED (0.003s)
+[2026-12-19 15:27:07.279751 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[notifications-NOT-FOUND] [call] PASSED (0.040s)
+[2026-12-19 15:27:07.285170 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[notifications-NOT-FOUND] [teardown] PASSED (0.002s)
+[2026-12-19 15:27:07.287719 India Standard Time] START tests/test_api_scenarios.py::test_unknown_record_returns_404[carts-NOT-FOUND]
+[2026-12-19 15:27:07.290840 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[carts-NOT-FOUND] [setup] PASSED (0.003s)
+[2026-12-19 15:27:07.327419 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[carts-NOT-FOUND] [call] PASSED (0.035s)
+[2026-12-19 15:27:07.331733 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[carts-NOT-FOUND] [teardown] PASSED (0.002s)
+[2026-12-19 15:27:07.334999 India Standard Time] START tests/test_api_scenarios.py::test_unknown_record_returns_404[reports-NOT-FOUND]
+[2026-12-19 15:27:07.337562 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[reports-NOT-FOUND] [setup] PASSED (0.003s)
+[2026-12-19 15:27:07.376018 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[reports-NOT-FOUND] [call] PASSED (0.037s)
+[2026-12-19 15:27:07.379660 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[reports-NOT-FOUND] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:07.383197 India Standard Time] START tests/test_api_scenarios.py::test_unknown_record_returns_404[webhooks-NOT-FOUND]
+[2026-12-19 15:27:07.386884 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[webhooks-NOT-FOUND] [setup] PASSED (0.004s)
+[2026-12-19 15:27:07.426316 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[webhooks-NOT-FOUND] [call] PASSED (0.038s)
+[2026-12-19 15:27:07.430012 India Standard Time] tests/test_api_scenarios.py::test_unknown_record_returns_404[webhooks-NOT-FOUND] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:07.433495 India Standard Time] START tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[users-VALIDATION]
+[2026-12-19 15:27:07.437355 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[users-VALIDATION] [setup] PASSED (0.004s)
+[2026-12-19 15:27:07.477915 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[users-VALIDATION] [call] PASSED (0.038s)
+[2026-12-19 15:27:07.481930 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[users-VALIDATION] [teardown] PASSED (0.002s)
+[2026-12-19 15:27:07.485124 India Standard Time] START tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[products-VALIDATION]
+[2026-12-19 15:27:07.489063 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[products-VALIDATION] [setup] PASSED (0.004s)
+[2026-12-19 15:27:07.527677 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[products-VALIDATION] [call] PASSED (0.036s)
+[2026-12-19 15:27:07.531833 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[products-VALIDATION] [teardown] PASSED (0.002s)
+[2026-12-19 15:27:07.535198 India Standard Time] START tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[orders-VALIDATION]
+[2026-12-19 15:27:07.538531 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[orders-VALIDATION] [setup] PASSED (0.003s)
+[2026-12-19 15:27:07.576004 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[orders-VALIDATION] [call] PASSED (0.035s)
+[2026-12-19 15:27:07.579557 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[orders-VALIDATION] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:07.582739 India Standard Time] START tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[customers-VALIDATION]
+[2026-12-19 15:27:07.587053 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[customers-VALIDATION] [setup] PASSED (0.004s)
+[2026-12-19 15:27:07.628527 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[customers-VALIDATION] [call] PASSED (0.039s)
+[2026-12-19 15:27:07.632856 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[customers-VALIDATION] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:07.635448 India Standard Time] START tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[employees-VALIDATION]
+[2026-12-19 15:27:07.637984 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[employees-VALIDATION] [setup] PASSED (0.003s)
+[2026-12-19 15:27:07.673894 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[employees-VALIDATION] [call] PASSED (0.034s)
+[2026-12-19 15:27:07.677237 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[employees-VALIDATION] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:07.680049 India Standard Time] START tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[payments-VALIDATION]
+[2026-12-19 15:27:07.684350 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[payments-VALIDATION] [setup] PASSED (0.004s)
+[2026-12-19 15:27:07.723307 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[payments-VALIDATION] [call] PASSED (0.037s)
+[2026-12-19 15:27:07.726751 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[payments-VALIDATION] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:07.729486 India Standard Time] START tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[accounts-VALIDATION]
+[2026-12-19 15:27:07.733721 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[accounts-VALIDATION] [setup] PASSED (0.004s)
+[2026-12-19 15:27:07.772883 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[accounts-VALIDATION] [call] PASSED (0.037s)
+[2026-12-19 15:27:07.776303 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[accounts-VALIDATION] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:07.778850 India Standard Time] START tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[patients-VALIDATION]
+[2026-12-19 15:27:07.783181 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[patients-VALIDATION] [setup] PASSED (0.004s)
+[2026-12-19 15:27:07.827921 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[patients-VALIDATION] [call] PASSED (0.042s)
+[2026-12-19 15:27:07.831773 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[patients-VALIDATION] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:07.835667 India Standard Time] START tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[flights-VALIDATION]
+[2026-12-19 15:27:07.838842 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[flights-VALIDATION] [setup] PASSED (0.003s)
+[2026-12-19 15:27:07.885394 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[flights-VALIDATION] [call] PASSED (0.045s)
+[2026-12-19 15:27:07.888629 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[flights-VALIDATION] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:07.890839 India Standard Time] START tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[books-VALIDATION]
+[2026-12-19 15:27:07.893329 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[books-VALIDATION] [setup] PASSED (0.002s)
+[2026-12-19 15:27:07.929011 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[books-VALIDATION] [call] PASSED (0.034s)
+[2026-12-19 15:27:07.933760 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[books-VALIDATION] [teardown] PASSED (0.002s)
+[2026-12-19 15:27:07.936376 India Standard Time] START tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[inventory-VALIDATION]
+[2026-12-19 15:27:07.938981 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[inventory-VALIDATION] [setup] PASSED (0.003s)
+[2026-12-19 15:27:07.976250 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[inventory-VALIDATION] [call] PASSED (0.036s)
+[2026-12-19 15:27:07.980646 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[inventory-VALIDATION] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:07.984317 India Standard Time] START tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[notifications-VALIDATION]
+[2026-12-19 15:27:07.987299 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[notifications-VALIDATION] [setup] PASSED (0.003s)
+[2026-12-19 15:27:08.027242 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[notifications-VALIDATION] [call] PASSED (0.038s)
+[2026-12-19 15:27:08.031405 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[notifications-VALIDATION] [teardown] PASSED (0.002s)
+[2026-12-19 15:27:08.034915 India Standard Time] START tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[carts-VALIDATION]
+[2026-12-19 15:27:08.038668 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[carts-VALIDATION] [setup] PASSED (0.004s)
+[2026-12-19 15:27:08.075586 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[carts-VALIDATION] [call] PASSED (0.035s)
+[2026-12-19 15:27:08.079142 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[carts-VALIDATION] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:08.082578 India Standard Time] START tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[reports-VALIDATION]
+[2026-12-19 15:27:08.085846 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[reports-VALIDATION] [setup] PASSED (0.003s)
+[2026-12-19 15:27:08.122625 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[reports-VALIDATION] [call] PASSED (0.035s)
+[2026-12-19 15:27:08.125816 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[reports-VALIDATION] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:08.128206 India Standard Time] START tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[webhooks-VALIDATION]
+[2026-12-19 15:27:08.132463 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[webhooks-VALIDATION] [setup] PASSED (0.004s)
+[2026-12-19 15:27:08.169520 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[webhooks-VALIDATION] [call] PASSED (0.035s)
+[2026-12-19 15:27:08.172803 India Standard Time] tests/test_api_scenarios.py::test_invalid_create_payload_returns_422[webhooks-VALIDATION] [teardown] PASSED (0.001s)
+[2026-12-19 15:27:08.175123 India Standard Time] START tests/test_api_scenarios.py::test_login_returns_tokens
+[2026-12-19 15:27:08.178123 India Standard Time] tests/test_api_scenarios.py::test_login_returns_tokens [setup] PASSED (0.003s)
+[2026-12-19 15:27:08.222186 India Standard Time] tests/test_api_scenarios.py::test_login_returns_tokens [call] PASSED (0.041s)
+[2026-12-19 15:27:08.225565 India Standard Time] tests/test_api_scenarios.py::test_login_returns_tokens [teardown] PASSED (0.001s)
+[2026-12-19 15:27:08.228741 India Standard Time] START tests/test_api_scenarios.py::test_invalid_login_returns_401
+[2026-12-19 15:27:08.232116 India Standard Time] tests/test_api_scenarios.py::test_invalid_login_returns_401 [setup] PASSED (0.003s)
+[2026-12-19 15:27:08.272178 India Standard Time] tests/test_api_scenarios.py::test_invalid_login_returns_401 [call] PASSED (0.037s)
+[2026-12-19 15:27:08.275633 India Standard Time] tests/test_api_scenarios.py::test_invalid_login_returns_401 [teardown] PASSED (0.001s)
+[2026-12-19 15:27:08.278210 India Standard Time] START tests/test_api_scenarios.py::test_current_user_requires_bearer_token
+[2026-12-19 15:27:08.281212 India Standard Time] tests/test_api_scenarios.py::test_current_user_requires_bearer_token [setup] PASSED (0.003s)
+[2026-12-19 15:27:08.320619 India Standard Time] tests/test_api_scenarios.py::test_current_user_requires_bearer_token [call] PASSED (0.037s)
+[2026-12-19 15:27:08.324244 India Standard Time] tests/test_api_scenarios.py::test_current_user_requires_bearer_token [teardown] PASSED (0.001s)
+[2026-12-19 15:27:08.327700 India Standard Time] START tests/test_api_scenarios.py::test_authenticated_user_and_token_refresh
+[2026-12-19 15:27:08.331926 India Standard Time] tests/test_api_scenarios.py::test_authenticated_user_and_token_refresh [setup] PASSED (0.004s)
+[2026-12-19 15:27:08.445871 India Standard Time] tests/test_api_scenarios.py::test_authenticated_user_and_token_refresh [call] PASSED (0.111s)
+[2026-12-19 15:27:08.449305 India Standard Time] tests/test_api_scenarios.py::test_authenticated_user_and_token_refresh [teardown] PASSED (0.001s)
+[2026-12-19 15:27:08.451548 India Standard Time] START tests/test_api_scenarios.py::test_register_user
+[2026-12-19 15:27:08.453829 India Standard Time] tests/test_api_scenarios.py::test_register_user [setup] PASSED (0.002s)
+[2026-12-19 15:27:08.495860 India Standard Time] tests/test_api_scenarios.py::test_register_user [call] PASSED (0.040s)
+[2026-12-19 15:27:08.500884 India Standard Time] tests/test_api_scenarios.py::test_register_user [teardown] PASSED (0.001s)
+[2026-12-19 15:27:08.504172 India Standard Time] START tests/test_api_scenarios.py::test_logout
+[2026-12-19 15:27:08.507107 India Standard Time] tests/test_api_scenarios.py::test_logout [setup] PASSED (0.003s)
+[2026-12-19 15:27:08.545744 India Standard Time] tests/test_api_scenarios.py::test_logout [call] PASSED (0.037s)
+[2026-12-19 15:27:08.549936 India Standard Time] tests/test_api_scenarios.py::test_logout [teardown] PASSED (0.001s)
+[2026-12-19 15:27:08.552267 India Standard Time] START tests/test_api_scenarios.py::test_status_simulator_returns_500
+[2026-12-19 15:27:08.554621 India Standard Time] tests/test_api_scenarios.py::test_status_simulator_returns_500 [setup] PASSED (0.002s)
+[2026-12-19 15:27:08.590600 India Standard Time] tests/test_api_scenarios.py::test_status_simulator_returns_500 [call] PASSED (0.034s)
+[2026-12-19 15:27:08.593847 India Standard Time] tests/test_api_scenarios.py::test_status_simulator_returns_500 [teardown] PASSED (0.001s)
+[2026-12-19 15:27:08.596538 India Standard Time] START tests/test_api_scenarios.py::test_error_simulator_returns_500
+[2026-12-19 15:27:08.600369 India Standard Time] tests/test_api_scenarios.py::test_error_simulator_returns_500 [setup] PASSED (0.004s)
+[2026-12-19 15:27:08.636817 India Standard Time] tests/test_api_scenarios.py::test_error_simulator_returns_500 [call] PASSED (0.034s)
+[2026-12-19 15:27:08.639697 India Standard Time] tests/test_api_scenarios.py::test_error_simulator_returns_500 [teardown] PASSED (0.001s)
+[2026-12-19 15:27:08.641918 India Standard Time] START tests/test_api_scenarios.py::test_rate_limit_has_retry_after
+[2026-12-19 15:27:08.644205 India Standard Time] tests/test_api_scenarios.py::test_rate_limit_has_retry_after [setup] PASSED (0.002s)
+[2026-12-19 15:27:08.679727 India Standard Time] tests/test_api_scenarios.py::test_rate_limit_has_retry_after [call] PASSED (0.034s)
+[2026-12-19 15:27:08.683862 India Standard Time] tests/test_api_scenarios.py::test_rate_limit_has_retry_after [teardown] PASSED (0.002s)
+[2026-12-19 15:27:08.686368 India Standard Time] START tests/test_api_scenarios.py::test_unstable_simulator_status_is_documented
+[2026-12-19 15:27:08.688717 India Standard Time] tests/test_api_scenarios.py::test_unstable_simulator_status_is_documented [setup] PASSED (0.002s)
+[2026-12-19 15:27:08.724994 India Standard Time] tests/test_api_scenarios.py::test_unstable_simulator_status_is_documented [call] PASSED (0.035s)
+[2026-12-19 15:27:08.728352 India Standard Time] tests/test_api_scenarios.py::test_unstable_simulator_status_is_documented [teardown] PASSED (0.001s)
+[2026-12-19 15:27:08.731192 India Standard Time] START tests/test_api_scenarios.py::test_delay_simulator
+[2026-12-19 15:27:08.734811 India Standard Time] tests/test_api_scenarios.py::test_delay_simulator [setup] PASSED (0.004s)
+[2026-12-19 15:27:10.792675 India Standard Time] tests/test_api_scenarios.py::test_delay_simulator [call] PASSED (2.056s)
+[2026-12-19 15:27:10.796213 India Standard Time] tests/test_api_scenarios.py::test_delay_simulator [teardown] PASSED (0.001s)
+[2026-12-19 15:27:10.798661 India Standard Time] START tests/test_api_scenarios.py::test_timeout_simulator_is_caught_by_client_timeout
+[2026-12-19 15:27:10.800941 India Standard Time] tests/test_api_scenarios.py::test_timeout_simulator_is_caught_by_client_timeout [setup] PASSED (0.002s)
+[2026-12-19 15:27:11.840578 India Standard Time] tests/test_api_scenarios.py::test_timeout_simulator_is_caught_by_client_timeout [call] PASSED (1.038s)
+[2026-12-19 15:27:11.845279 India Standard Time] tests/test_api_scenarios.py::test_timeout_simulator_is_caught_by_client_timeout [teardown] PASSED (0.001s)
+[2026-12-19 15:27:11.847568 India Standard Time] START tests/test_api_scenarios.py::test_invalid_json_simulator
+[2026-12-19 15:27:11.850613 India Standard Time] tests/test_api_scenarios.py::test_invalid_json_simulator [setup] PASSED (0.003s)
+[2026-12-19 15:27:11.972384 India Standard Time] tests/test_api_scenarios.py::test_invalid_json_simulator [call] PASSED (0.120s)
+[2026-12-19 15:27:11.975768 India Standard Time] tests/test_api_scenarios.py::test_invalid_json_simulator [teardown] PASSED (0.001s)
+[2026-12-19 15:27:11.978551 India Standard Time] START tests/test_api_scenarios.py::test_empty_body_simulator
+[2026-12-19 15:27:11.981126 India Standard Time] tests/test_api_scenarios.py::test_empty_body_simulator [setup] PASSED (0.003s)
+[2026-12-19 15:27:12.474041 India Standard Time] tests/test_api_scenarios.py::test_empty_body_simulator [call] PASSED (0.491s)
+[2026-12-19 15:27:12.477136 India Standard Time] tests/test_api_scenarios.py::test_empty_body_simulator [teardown] PASSED (0.001s)
+[2026-12-19 15:27:12.479392 India Standard Time] START tests/test_api_scenarios.py::test_null_body_simulator
+[2026-12-19 15:27:12.481664 India Standard Time] tests/test_api_scenarios.py::test_null_body_simulator [setup] PASSED (0.002s)
+[2026-12-19 15:27:12.517783 India Standard Time] tests/test_api_scenarios.py::test_null_body_simulator [call] PASSED (0.034s)
+[2026-12-19 15:27:12.520963 India Standard Time] tests/test_api_scenarios.py::test_null_body_simulator [teardown] PASSED (0.001s)
+[2026-12-19 15:27:12.523269 India Standard Time] START tests/test_api_scenarios.py::test_header_echo
+[2026-12-19 15:27:12.526560 India Standard Time] tests/test_api_scenarios.py::test_header_echo [setup] PASSED (0.003s)
+[2026-12-19 15:27:12.566525 India Standard Time] tests/test_api_scenarios.py::test_header_echo [call] PASSED (0.037s)
+[2026-12-19 15:27:12.569575 India Standard Time] tests/test_api_scenarios.py::test_header_echo [teardown] PASSED (0.001s)
+[2026-12-19 15:27:12.571966 India Standard Time] START tests/test_api_scenarios.py::test_request_echo
+[2026-12-19 15:27:12.574713 India Standard Time] tests/test_api_scenarios.py::test_request_echo [setup] PASSED (0.003s)
+[2026-12-19 15:27:12.621500 India Standard Time] tests/test_api_scenarios.py::test_request_echo [call] PASSED (0.045s)
+[2026-12-19 15:27:12.625108 India Standard Time] tests/test_api_scenarios.py::test_request_echo [teardown] PASSED (0.001s)
+[2026-12-19 15:27:12.628207 India Standard Time] START tests/test_api_scenarios.py::test_file_upload
+[2026-12-19 15:27:12.656744 India Standard Time] tests/test_api_scenarios.py::test_file_upload [setup] PASSED (0.029s)
+[2026-12-19 15:27:12.707281 India Standard Time] tests/test_api_scenarios.py::test_file_upload [call] PASSED (0.049s)
+[2026-12-19 15:27:12.710895 India Standard Time] tests/test_api_scenarios.py::test_file_upload [teardown] PASSED (0.001s)
+[2026-12-19 15:27:12.714040 India Standard Time] START tests/test_api_scenarios.py::test_csv_download
+[2026-12-19 15:27:12.716482 India Standard Time] tests/test_api_scenarios.py::test_csv_download [setup] PASSED (0.002s)
+[2026-12-19 15:27:12.754575 India Standard Time] tests/test_api_scenarios.py::test_csv_download [call] PASSED (0.036s)
+[2026-12-19 15:27:12.757978 India Standard Time] tests/test_api_scenarios.py::test_csv_download [teardown] PASSED (0.001s)
+[2026-12-19 15:27:12.760265 India Standard Time] START tests/test_api_scenarios.py::test_svg_avatar
+[2026-12-19 15:27:12.763564 India Standard Time] tests/test_api_scenarios.py::test_svg_avatar [setup] PASSED (0.003s)
+[2026-12-19 15:27:12.793877 India Standard Time] tests/test_api_scenarios.py::test_svg_avatar [call] PASSED (0.028s)
+[2026-12-19 15:27:12.840419 India Standard Time] tests/test_api_scenarios.py::test_svg_avatar [teardown] PASSED (0.045s)
+[2026-12-19 15:27:12.847804 India Standard Time] Pytest session finished: exit status 0; total=188, passed=188, failed=0, skipped=0, duration=14.59s; report=c:\Users\utkar\Desktop\Uday Waghamare\Generative AI\Python\test-runs\20261219-152658-253416\test-report.html

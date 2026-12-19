@@ -1,0 +1,71 @@
+Run ID: 20261219-153100-631292
+Working directory: C:\Users\utkar\Desktop\Uday Waghamare\Generative AI\Python
+Command: 'C:\Users\utkar\Desktop\Uday Waghamare\Generative AI\Python\.venv\Scripts\python.exe' -m pytest
+HTML report: c:\Users\utkar\Desktop\Uday Waghamare\Generative AI\Python\test-runs\20261219-153100-631292\test-report.html
+[2026-12-19 15:31:00.671940 India Standard Time] Pytest session started.
+[2026-12-19 15:31:00.703126 India Standard Time] Collection finished: 16 test cases selected.
+[2026-12-19 15:31:00.704487 India Standard Time] START tests/test_scenarios.py::test_data_entry_form_retains_values[chromium]
+[2026-12-19 15:31:06.983946 India Standard Time] tests/test_scenarios.py::test_data_entry_form_retains_values[chromium] [setup] PASSED (6.279s)
+[2026-12-19 15:31:07.298397 India Standard Time] tests/test_scenarios.py::test_data_entry_form_retains_values[chromium] [call] PASSED (0.313s)
+[2026-12-19 15:31:07.961504 India Standard Time] tests/test_scenarios.py::test_data_entry_form_retains_values[chromium] [teardown] PASSED (0.011s)
+[2026-12-19 15:31:07.963386 India Standard Time] START tests/test_scenarios.py::test_single_file_upload[chromium]
+[2026-12-19 15:31:12.716736 India Standard Time] tests/test_scenarios.py::test_single_file_upload[chromium] [setup] PASSED (4.753s)
+[2026-12-19 15:31:12.764834 India Standard Time] tests/test_scenarios.py::test_single_file_upload[chromium] [call] PASSED (0.046s)
+[2026-12-19 15:31:13.356003 India Standard Time] tests/test_scenarios.py::test_single_file_upload[chromium] [teardown] PASSED (0.007s)
+[2026-12-19 15:31:13.357448 India Standard Time] START tests/test_scenarios.py::test_multiple_file_upload[chromium]
+[2026-12-19 15:31:18.623171 India Standard Time] tests/test_scenarios.py::test_multiple_file_upload[chromium] [setup] PASSED (5.266s)
+[2026-12-19 15:31:18.688292 India Standard Time] tests/test_scenarios.py::test_multiple_file_upload[chromium] [call] PASSED (0.064s)
+[2026-12-19 15:31:19.112933 India Standard Time] tests/test_scenarios.py::test_multiple_file_upload[chromium] [teardown] PASSED (0.007s)
+[2026-12-19 15:31:19.114342 India Standard Time] START tests/test_scenarios.py::test_static_book_table_has_expected_rows[chromium]
+[2026-12-19 15:31:23.319428 India Standard Time] tests/test_scenarios.py::test_static_book_table_has_expected_rows[chromium] [setup] PASSED (4.205s)
+[2026-12-19 15:31:23.343344 India Standard Time] tests/test_scenarios.py::test_static_book_table_has_expected_rows[chromium] [call] PASSED (0.023s)
+[2026-12-19 15:31:23.764098 India Standard Time] tests/test_scenarios.py::test_static_book_table_has_expected_rows[chromium] [teardown] PASSED (0.007s)
+[2026-12-19 15:31:23.765472 India Standard Time] START tests/test_scenarios.py::test_dynamic_table_exposes_process_metrics[chromium]
+[2026-12-19 15:31:27.605803 India Standard Time] tests/test_scenarios.py::test_dynamic_table_exposes_process_metrics[chromium] [setup] PASSED (3.840s)
+[2026-12-19 15:31:27.637407 India Standard Time] tests/test_scenarios.py::test_dynamic_table_exposes_process_metrics[chromium] [call] PASSED (0.030s)
+[2026-12-19 15:31:28.010850 India Standard Time] tests/test_scenarios.py::test_dynamic_table_exposes_process_metrics[chromium] [teardown] PASSED (0.007s)
+[2026-12-19 15:31:28.012194 India Standard Time] START tests/test_scenarios.py::test_pagination_changes_product_rows[chromium]
+[2026-12-19 15:31:31.898020 India Standard Time] tests/test_scenarios.py::test_pagination_changes_product_rows[chromium] [setup] PASSED (3.886s)
+[2026-12-19 15:31:31.966145 India Standard Time] tests/test_scenarios.py::test_pagination_changes_product_rows[chromium] [call] PASSED (0.067s)
+[2026-12-19 15:31:32.340222 India Standard Time] tests/test_scenarios.py::test_pagination_changes_product_rows[chromium] [teardown] PASSED (0.007s)
+[2026-12-19 15:31:32.341846 India Standard Time] START tests/test_scenarios.py::test_dynamic_button_starts[chromium]
+[2026-12-19 15:31:36.314512 India Standard Time] tests/test_scenarios.py::test_dynamic_button_starts[chromium] [setup] PASSED (3.973s)
+[2026-12-19 15:31:36.366912 India Standard Time] tests/test_scenarios.py::test_dynamic_button_starts[chromium] [call] PASSED (0.052s)
+[2026-12-19 15:31:36.862915 India Standard Time] tests/test_scenarios.py::test_dynamic_button_starts[chromium] [teardown] PASSED (0.007s)
+[2026-12-19 15:31:36.864252 India Standard Time] START tests/test_scenarios.py::test_simple_alert_is_opened_and_accepted[chromium]
+[2026-12-19 15:31:40.334814 India Standard Time] tests/test_scenarios.py::test_simple_alert_is_opened_and_accepted[chromium] [setup] PASSED (3.471s)
+[2026-12-19 15:31:40.386642 India Standard Time] tests/test_scenarios.py::test_simple_alert_is_opened_and_accepted[chromium] [call] PASSED (0.051s)
+[2026-12-19 15:31:40.894986 India Standard Time] tests/test_scenarios.py::test_simple_alert_is_opened_and_accepted[chromium] [teardown] PASSED (0.012s)
+[2026-12-19 15:31:40.897053 India Standard Time] START tests/test_scenarios.py::test_confirmation_alert_can_be_accepted_and_dismissed[chromium]
+[2026-12-19 15:31:44.620700 India Standard Time] tests/test_scenarios.py::test_confirmation_alert_can_be_accepted_and_dismissed[chromium] [setup] PASSED (3.724s)
+[2026-12-19 15:31:44.760177 India Standard Time] tests/test_scenarios.py::test_confirmation_alert_can_be_accepted_and_dismissed[chromium] [call] PASSED (0.138s)
+[2026-12-19 15:31:45.328330 India Standard Time] tests/test_scenarios.py::test_confirmation_alert_can_be_accepted_and_dismissed[chromium] [teardown] PASSED (0.015s)
+[2026-12-19 15:31:45.331571 India Standard Time] START tests/test_scenarios.py::test_prompt_alert_accepts_text[chromium]
+[2026-12-19 15:31:50.244614 India Standard Time] tests/test_scenarios.py::test_prompt_alert_accepts_text[chromium] [setup] PASSED (4.913s)
+[2026-12-19 15:31:50.326603 India Standard Time] tests/test_scenarios.py::test_prompt_alert_accepts_text[chromium] [call] PASSED (0.081s)
+[2026-12-19 15:31:50.968348 India Standard Time] tests/test_scenarios.py::test_prompt_alert_accepts_text[chromium] [teardown] PASSED (0.012s)
+[2026-12-19 15:31:50.971117 India Standard Time] START tests/test_scenarios.py::test_hover_reveals_menu_options[chromium]
+[2026-12-19 15:31:54.856461 India Standard Time] tests/test_scenarios.py::test_hover_reveals_menu_options[chromium] [setup] PASSED (3.885s)
+[2026-12-19 15:31:54.931528 India Standard Time] tests/test_scenarios.py::test_hover_reveals_menu_options[chromium] [call] PASSED (0.074s)
+[2026-12-19 15:31:55.669960 India Standard Time] tests/test_scenarios.py::test_hover_reveals_menu_options[chromium] [teardown] PASSED (0.015s)
+[2026-12-19 15:31:55.671932 India Standard Time] START tests/test_scenarios.py::test_double_click_copies_text[chromium]
+[2026-12-19 15:31:59.358396 India Standard Time] tests/test_scenarios.py::test_double_click_copies_text[chromium] [setup] PASSED (3.686s)
+[2026-12-19 15:31:59.418723 India Standard Time] tests/test_scenarios.py::test_double_click_copies_text[chromium] [call] PASSED (0.059s)
+[2026-12-19 15:31:59.885462 India Standard Time] tests/test_scenarios.py::test_double_click_copies_text[chromium] [teardown] PASSED (0.007s)
+[2026-12-19 15:31:59.886905 India Standard Time] START tests/test_scenarios.py::test_drag_and_drop_places_item_in_target[chromium]
+[2026-12-19 15:32:04.228679 India Standard Time] tests/test_scenarios.py::test_drag_and_drop_places_item_in_target[chromium] [setup] PASSED (4.342s)
+[2026-12-19 15:32:04.386318 India Standard Time] tests/test_scenarios.py::test_drag_and_drop_places_item_in_target[chromium] [call] PASSED (0.156s)
+[2026-12-19 15:32:04.970832 India Standard Time] tests/test_scenarios.py::test_drag_and_drop_places_item_in_target[chromium] [teardown] PASSED (0.006s)
+[2026-12-19 15:32:04.972146 India Standard Time] START tests/test_scenarios.py::test_price_slider_is_keyboard_operable[chromium]
+[2026-12-19 15:32:08.917795 India Standard Time] tests/test_scenarios.py::test_price_slider_is_keyboard_operable[chromium] [setup] PASSED (3.946s)
+[2026-12-19 15:32:08.986347 India Standard Time] tests/test_scenarios.py::test_price_slider_is_keyboard_operable[chromium] [call] PASSED (0.067s)
+[2026-12-19 15:32:09.499310 India Standard Time] tests/test_scenarios.py::test_price_slider_is_keyboard_operable[chromium] [teardown] PASSED (0.007s)
+[2026-12-19 15:32:09.501161 India Standard Time] START tests/test_scenarios.py::test_scrolling_dropdown_has_selectable_options[chromium]
+[2026-12-19 15:32:13.354094 India Standard Time] tests/test_scenarios.py::test_scrolling_dropdown_has_selectable_options[chromium] [setup] PASSED (3.853s)
+[2026-12-19 15:32:13.422839 India Standard Time] tests/test_scenarios.py::test_scrolling_dropdown_has_selectable_options[chromium] [call] PASSED (0.068s)
+[2026-12-19 15:32:13.907650 India Standard Time] tests/test_scenarios.py::test_scrolling_dropdown_has_selectable_options[chromium] [teardown] PASSED (0.011s)
+[2026-12-19 15:32:13.909166 India Standard Time] START tests/test_scenarios.py::test_product_and_broken_link_examples_are_present[chromium]
+[2026-12-19 15:32:17.583194 India Standard Time] tests/test_scenarios.py::test_product_and_broken_link_examples_are_present[chromium] [setup] PASSED (3.674s)
+[2026-12-19 15:32:17.634721 India Standard Time] tests/test_scenarios.py::test_product_and_broken_link_examples_are_present[chromium] [call] PASSED (0.051s)
+[2026-12-19 15:32:19.120770 India Standard Time] tests/test_scenarios.py::test_product_and_broken_link_examples_are_present[chromium] [teardown] PASSED (1.027s)
+[2026-12-19 15:32:19.327769 India Standard Time] Pytest session finished: exit status 0; total=16, passed=16, failed=0, skipped=0, duration=78.70s; report=c:\Users\utkar\Desktop\Uday Waghamare\Generative AI\Python\test-runs\20261219-153100-631292\test-report.html
